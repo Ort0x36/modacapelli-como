@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ModaCapelli by Renata | Parrucchieri in Piazza Volta, Como</title>
+<meta name="description" content="ModaCapelli by Renata, parrucchieri in Piazza Alessandro Volta 17 a Como: tagli moda, colore, schiariture, estensioni e trattamenti benessere per cute e capelli. Orario continuato dal martedì al sabato.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://modacapelli-como.vercel.app/">
+<meta name="theme-color" content="#2a201b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="ModaCapelli by Renata">
+<meta property="og:title" content="ModaCapelli by Renata, parrucchieri in Piazza Volta a Como">
+<meta property="og:description" content="Tagli moda, colore, estensioni e benessere per cute e capelli. Prepara la tua consulenza in un minuto e chiamaci con la scheda pronta.">
+<meta property="og:url" content="https://modacapelli-como.vercel.app/">
+<meta property="og:image" content="https://modacapelli-como.vercel.app/og-image.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"ModaCapelli by Renata","legalName":"Modacapelli di Fedeli Renata & Marino Salvatore S.n.c.","url":"https://modacapelli-como.vercel.app/","image":"https://modacapelli-como.vercel.app/og-image.jpg","telephone":"+39 031 273151",
+"address":{"@type":"PostalAddress","streetAddress":"Piazza Alessandro Volta, 17","postalCode":"22100","addressLocality":"Como","addressRegion":"CO","addressCountry":"IT"},
+"geo":{"@type":"GeoCoordinates","latitude":45.8115493,"longitude":9.079713},
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"08:30","closes":"18:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"08:30","closes":"18:30"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","bestRating":"5"},
+"sameAs":["https://www.instagram.com/modacapellibyrenata/"]}
+</script>
+<style>
+:root{
+ --avorio:#f6f1ea;--carta:#fffcf7;--sabbia:#ece4d8;--argento:#e4e2de;--argento-2:#c9c7c3;--pietra:#74777c;
+ --espresso:#2a201b;--persiana:#5b3b2c;--testo:#2a201b;--testo-2:#5e534c;--geranio:#b3303a;--geranio-2:#d94b50;--rame:#b5602d;
+ --linea:rgba(42,32,27,.14);
+ --titolo:"Syne",system-ui,sans-serif;--sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --ease:cubic-bezier(.2,.7,.2,1);--max:1180px;--gut:clamp(16px,4vw,40px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.65 var(--sans);color:var(--testo);background:var(--avorio);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--geranio);outline-offset:3px;border-radius:8px}
+.wrap{width:min(var(--max),100% - 2*var(--gut));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.occhiello{display:inline-flex;align-items:center;gap:10px;font:600 15px/1.3 var(--sans);color:var(--geranio)}
+.occhiello::before{content:"";width:14px;height:18px;border:2px solid currentColor;border-radius:50%}
+h1,h2,h3{font-family:var(--titolo);font-weight:700;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,54px)}
+h3{font-size:22px;line-height:1.2}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--testo-2);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1.5px solid transparent;font:600 16px/1.1 var(--sans);text-decoration:none;transition:transform .25s var(--ease),background .25s,color .25s,border-color .25s;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-scuro{background:var(--espresso);color:#fff}
+.btn-scuro:hover{background:#000;transform:translateY(-2px)}
+.btn-rosso{background:var(--geranio);color:#fff}
+.btn-rosso:hover{background:#9a2630;transform:translateY(-2px)}
+.btn-linea{border-color:var(--espresso);color:var(--espresso);background:transparent}
+.btn-linea:hover{background:var(--espresso);color:#fff}
+.nota-prev{font-size:14px;line-height:1.45;color:var(--testo-2);margin-top:10px}
+
+/* reveal */
+[data-rv]{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+[data-rv].in{opacity:1;transform:none}
+
+/* ringhiera: il ferro battuto dei balconi sopra il salone */
+.ringhiera{height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='26' viewBox='0 0 44 26'%3E%3Cg fill='none' stroke='%235b3b2c' stroke-width='1.6'%3E%3Cpath d='M0 2h44M0 24h44'/%3E%3Cellipse cx='22' cy='13' rx='9' ry='7'/%3E%3Ccircle cx='0' cy='13' r='3'/%3E%3Ccircle cx='44' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center;opacity:.55}
+.ringhiera.chiara{filter:invert(1) brightness(1.6);opacity:.35}
+
+/* testata */
+.testata{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+.testata.pieno{background:rgba(246,241,234,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--linea)}
+.testata .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px}
+.logo{display:block;color:var(--espresso);text-decoration:none;width:150px;flex:none}
+.logo-svg{width:100%;height:auto}
+.menu{display:flex;align-items:center;gap:6px}
+.menu a{text-decoration:none;font-weight:500;font-size:16px;padding:10px 12px;border-radius:999px;transition:background .2s}
+.menu a:hover{background:rgba(42,32,27,.07)}
+.menu .btn{margin-left:8px;min-height:46px;padding:0 18px}
+.menu .btn:hover{background:#000}
+.panino{display:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--espresso);background:var(--carta);align-items:center;justify-content:center;flex:none}
+.panino span,.panino span::before,.panino span::after{display:block;width:18px;height:2px;background:var(--espresso);border-radius:2px;transition:transform .3s var(--ease),background .2s;position:relative}
+.panino span::before,.panino span::after{content:"";position:absolute;left:0}
+.panino span::before{top:-6px}.panino span::after{top:6px}
+.panino[aria-expanded=true] span{background:transparent}
+.panino[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.panino[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:900px){
+ .panino{display:inline-flex}
+ .menu{position:fixed;left:12px;right:12px;top:82px;flex-direction:column;align-items:stretch;gap:2px;padding:14px;background:var(--carta);border:1px solid var(--linea);border-radius:22px;box-shadow:0 24px 50px rgba(42,32,27,.18);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,visibility .25s,transform .25s var(--ease)}
+ .menu.aperto{opacity:1;visibility:visible;transform:none}
+ .menu a{font-size:18px;padding:14px 16px}
+ .menu .btn{margin:8px 0 0;min-height:52px}
+}
+
+/* apertura */
+.apertura{position:relative;padding:118px 0 70px;overflow:hidden}
+.apertura::before{content:"";position:absolute;right:-18vw;top:-10vw;width:62vw;height:62vw;border-radius:50%;background:radial-gradient(closest-side,#efe5d6,transparent);z-index:-1}
+.ap-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,70px);align-items:center}
+.ap-grid>*{min-width:0}
+.apertura h1{font-size:clamp(38px,5.6vw,74px);margin:18px 0 20px}
+.apertura h1 em{font-style:normal;color:var(--geranio)}
+.ap-azioni{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ap-segni{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:15px;color:var(--testo-2)}
+.ap-segni b{color:var(--testo);font-weight:700}
+.ap-segni .voto{display:flex;align-items:center;gap:8px}
+.ap-segni .voto svg{width:84px;height:17px;fill:#e0a526}
+.ovale-wrap{position:relative;width:min(100%,460px);margin-inline:auto}
+.ovale{position:relative;aspect-ratio:4/5.3;border-radius:50%;overflow:hidden;background:var(--sabbia);box-shadow:0 30px 60px -20px rgba(42,32,27,.45);outline:1.5px solid var(--persiana);outline-offset:10px}
+.ovale img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.4s ease,transform 7s linear}
+.ovale img.on{opacity:1;transform:scale(1)}
+.ovale-firma{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);background:var(--carta);border:1px solid var(--linea);border-radius:999px;padding:9px 18px;font-size:15px;line-height:1.35;text-align:center;width:max-content;box-shadow:0 10px 24px rgba(42,32,27,.12);max-width:calc(100% - 20px)}
+.ovale-firma i{font-style:normal;color:var(--testo-2)}
+.targa-mini{position:absolute;left:-14px;top:22px;width:150px;aspect-ratio:3/4;border-radius:50%;background:linear-gradient(160deg,#f4f3f1,#d4d2ce);border:4px solid #8a8d92;box-shadow:0 14px 30px rgba(42,32,27,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;gap:4px;color:var(--espresso)}
+.targa-mini .pallino{width:10px;height:10px;border-radius:50%;background:var(--pietra)}
+.targa-mini.aperto .pallino{background:#2f8a4c;box-shadow:0 0 0 0 rgba(47,138,76,.5);animation:pulsa 2s infinite}
+.targa-mini b{font:700 15px/1.15 var(--titolo)}
+.targa-mini small{font-size:13px;line-height:1.3;color:var(--testo-2)}
+@keyframes pulsa{70%{box-shadow:0 0 0 9px rgba(47,138,76,0)}100%{box-shadow:0 0 0 0 rgba(47,138,76,0)}}
+
+/* nastro con i nomi dei loro highlights */
+.nastro{background:var(--espresso);color:#f3ece2;overflow:hidden;padding:16px 0}
+.nastro-in{display:flex;gap:44px;width:max-content;animation:scorri 38s linear infinite;font:700 clamp(20px,2.6vw,30px)/1 var(--titolo)}
+.nastro-in span{display:flex;align-items:center;gap:44px;white-space:nowrap}
+.nastro-in span::after{content:"";width:14px;height:18px;border:2px solid var(--geranio-2);border-radius:50%}
+@keyframes scorri{to{transform:translateX(-50%)}}
+
+/* colore: carosello */
+.sez{padding:clamp(70px,9vw,120px) 0}
+.testa-sez{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.testa-sez>div{min-width:0;max-width:680px}
+.testa-sez h2{margin:12px 0 12px}
+.filtri{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--linea);background:var(--carta);font-weight:600;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--espresso)}
+.chip[aria-pressed=true]{background:var(--espresso);border-color:var(--espresso);color:#fff}
+.carosello{position:relative}
+.binario{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 2px 18px;scrollbar-width:none}
+.binario::-webkit-scrollbar{display:none}
+.lavoro{flex:0 0 clamp(240px,26vw,300px);scroll-snap-align:start;min-width:0;display:flex;flex-direction:column}
+.lavoro .foto{position:relative;aspect-ratio:3/4;border-radius:999px 999px 22px 22px;overflow:hidden;background:var(--sabbia)}
+.lavoro .foto img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.lavoro:hover .foto img{transform:scale(1.04)}
+.lavoro .fam{position:absolute;left:12px;top:auto;bottom:12px;background:rgba(255,252,247,.94);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--espresso)}
+.lavoro h3{font-size:19px;margin:14px 0 4px}
+.lavoro p{font-size:15px;color:var(--testo-2);line-height:1.45}
+.lavoro .voglio{margin-top:12px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--espresso);background:transparent;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.lavoro .voglio svg{width:18px;height:18px}
+.lavoro .voglio:hover{background:var(--espresso);color:#fff}
+.freccia{position:absolute;top:calc(50% - 60px);z-index:2;width:48px;height:48px;border-radius:50%;border:none;background:var(--carta);box-shadow:0 8px 22px rgba(42,32,27,.2);display:flex;align-items:center;justify-content:center;transition:opacity .2s,transform .2s}
+.freccia svg{width:22px;height:22px}
+.freccia.prec{left:-12px}.freccia.prec svg{transform:rotate(180deg)}
+.freccia.succ{right:-12px}
+.freccia:disabled{opacity:0;pointer-events:none}
+.fonte{font-size:14px;color:var(--testo-2);margin-top:6px}
+
+/* consulenza */
+.consulenza{background:var(--carta);border-block:1px solid var(--linea)}
+.cons-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:34px}
+.cons-grid>*{min-width:0}
+.passo{border:0;min-width:0;padding:0 0 26px;margin:0 0 26px;border-bottom:1px solid var(--linea)}
+.passo:last-of-type{border-bottom:0;margin-bottom:0}
+.passo legend{font:700 20px/1.25 var(--titolo);margin-bottom:6px;display:flex;align-items:center;gap:12px;float:left;width:100%}
+.passo legend .n{flex:none;width:34px;height:42px;border-radius:50%;border:1.5px solid var(--persiana);display:inline-flex;align-items:center;justify-content:center;font-size:16px}
+.passo .aiuto{clear:both;font-size:15px;color:var(--testo-2);margin-bottom:14px;padding-top:2px}
+.opzioni{clear:both;display:flex;flex-wrap:wrap;gap:10px}
+.opz{position:relative}
+.opz input{position:absolute;opacity:0;width:1px;height:1px}
+.opz span{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;font-weight:600;font-size:16px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.opz span:hover{border-color:var(--espresso)}
+.opz input:checked+span{background:var(--espresso);border-color:var(--espresso);color:#fff}
+.opz input:focus-visible+span{outline:3px solid var(--geranio);outline-offset:3px}
+.toni{clear:both;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px}
+.tono{position:relative;min-width:0}
+.tono input{position:absolute;opacity:0;width:1px;height:1px}
+.tono label{display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;text-align:center;font-weight:600;font-size:15px;line-height:1.25;padding:10px 6px 12px;border-radius:20px;border:1.5px solid transparent;transition:border-color .2s,background .2s}
+.tono label img{width:76px;height:96px;border-radius:50%;object-fit:cover;outline:2px solid transparent;outline-offset:3px;transition:outline-color .2s}
+.tono input:checked+label{border-color:var(--espresso);background:#fff}
+.tono input:checked+label img{outline-color:var(--geranio)}
+.tono input:focus-visible+label{outline:3px solid var(--geranio)}
+.tono .swatch{width:76px;height:96px;border-radius:50%;background:linear-gradient(160deg,#eceae6,#9fa3a8 60%,#5d6166)}
+.giorni{clear:both;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.giorno{position:relative;min-width:0}
+.giorno input{position:absolute;opacity:0;width:1px;height:1px}
+.giorno label{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;border-radius:18px;border:1.5px solid var(--linea);background:#fff;cursor:pointer;line-height:1.2;transition:background .2s,border-color .2s,color .2s}
+.giorno label b{font-size:16px}
+.giorno label small{font-size:13px;color:var(--testo-2)}
+.giorno input:checked+label{background:var(--espresso);border-color:var(--espresso);color:#fff}
+.giorno input:checked+label small{color:#e6ddd2}
+.giorno input:focus-visible+label{outline:3px solid var(--geranio);outline-offset:2px}
+.campo{display:block;margin-top:16px;clear:both}
+.campo span{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.campo input,.campo textarea{width:100%;min-width:0;-webkit-appearance:none;appearance:none;border:1.5px solid var(--linea);background:#fff;border-radius:14px;padding:13px 16px;font-size:17px}
+.campo textarea{min-height:84px;resize:vertical}
+.campo input:focus,.campo textarea:focus{border-color:var(--espresso);outline:none}
+
+.scheda{position:sticky;top:96px;background:linear-gradient(170deg,#f5f4f2,#dedcd8);border:5px solid #8a8d92;border-radius:46% 46% 34px 34px / 22% 22% 34px 34px;padding:46px clamp(20px,3vw,34px) 28px;box-shadow:0 26px 50px -18px rgba(42,32,27,.35)}
+.scheda .logo-svg{width:170px;margin:0 auto 6px;color:var(--espresso)}
+.scheda h3{text-align:center;font-size:17px;letter-spacing:.06em;text-transform:uppercase;font-family:var(--sans);font-weight:700;color:var(--testo-2);margin-bottom:16px}
+.scheda-foto{width:110px;height:140px;margin:0 auto 16px;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 8px 18px rgba(42,32,27,.2);background:var(--sabbia)}
+.scheda-foto img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.righe{list-style:none;display:grid;gap:8px;font-size:16px;line-height:1.4;margin-bottom:16px}
+.righe li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;border-bottom:1px dashed rgba(42,32,27,.2);padding-bottom:7px}
+.righe li b{font-weight:600;color:var(--testo-2);font-size:14px;padding-top:1px}
+.righe li.vuoto span{color:#8b817a}
+.scheda .azioni{display:grid;gap:10px}
+.scheda .azioni .btn{width:100%}
+.copia{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;background:none;border:none;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.copia svg{width:18px;height:18px}
+.msg-anteprima{margin-top:12px}
+.msg-anteprima summary{cursor:pointer;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+.msg-anteprima pre{white-space:pre-wrap;font:15px/1.5 var(--sans);background:rgba(255,255,255,.7);border-radius:14px;padding:12px 14px}
+
+/* benessere */
+.benessere{background:var(--espresso);color:#f3ece2}
+.benessere .lead{color:#d6cbbf}
+.benessere .occhiello{color:#f08a7f}
+.ben-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.ben{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.ben .ben-img{aspect-ratio:4/3;overflow:hidden;background:#3a2e28}
+.ben .ben-img img{width:100%;height:100%;object-fit:cover}
+.ben .ben-silver{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 30%,#f2f2f0,#a8acb1 55%,#5c6066);color:#1f1f22;text-align:center;padding:20px}
+.ben .ben-silver b{font:800 clamp(30px,3vw,40px)/1 var(--titolo);display:block}
+.ben .ben-silver small{font-size:15px;font-weight:600;display:block;margin-top:6px}
+.ben .ben-est{aspect-ratio:4/3;position:relative;overflow:hidden}
+.ben .ben-est img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.ben-corpo{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ben-corpo p{color:#d6cbbf;font-size:16px}
+.ben-corpo .fonte{color:#b3a79b}
+.ben-corpo .btn{margin-top:auto;align-self:flex-start;min-height:46px;border-color:#f3ece2;color:#f3ece2;background:transparent}
+.ben-corpo .btn:hover{background:#f3ece2;color:var(--espresso)}
+.ben-corpo .btn.fatto{background:#f3ece2;color:var(--espresso)}
+
+/* prova */
+.prova{padding:clamp(60px,8vw,100px) 0}
+.prova-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+.voto-grande{width:clamp(200px,24vw,260px);aspect-ratio:3/4;border-radius:50%;border:1.5px solid var(--persiana);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--carta);outline:1.5px solid var(--persiana);outline-offset:8px}
+.voto-grande b{font:800 clamp(64px,8vw,88px)/1 var(--titolo)}
+.voto-grande svg{width:120px;height:24px;fill:#e0a526;margin:10px 0 8px}
+.voto-grande small{font-size:15px;color:var(--testo-2)}
+.prova h2{margin:12px 0 14px}
+
+/* salone */
+.salone{background:var(--sabbia)}
+.sal-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:36px}
+.sal-grid>*{min-width:0}
+.targa{position:relative;width:min(100%,400px);margin-inline:auto;aspect-ratio:3/4.1;border-radius:50%;background:linear-gradient(165deg,#fafaf9,#d2d0cc);border:8px solid #8a8d92;box-shadow:inset 0 0 0 2px #fff,0 30px 50px -20px rgba(42,32,27,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12% 13%;color:var(--espresso)}
+.targa .logo-svg{width:78%;margin-bottom:12px}
+.targa h3{font:700 clamp(16px,1.8vw,19px)/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.orari{list-style:none;display:grid;gap:4px;width:100%;font-size:16px}
+.orari li{display:flex;justify-content:space-between;gap:8px;padding:5px 10px;border-radius:10px}
+.orari li.oggi{background:var(--espresso);color:#fff;font-weight:600}
+.orari li.chiuso span:last-child{color:#8b817a}
+.orari li.oggi.chiuso span:last-child{color:#e6ddd2}
+.stato{margin-top:12px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px;justify-content:center}
+.stato i{width:10px;height:10px;border-radius:50%;background:var(--pietra);flex:none}
+.stato.aperto i{background:#2f8a4c}
+.dove h3{font-size:26px;margin-bottom:8px}
+.dove p{color:var(--testo-2)}
+.dove .ind{font-size:19px;color:var(--testo);font-weight:600;margin:16px 0 4px}
+.mappa{margin-top:22px;border-radius:28px;overflow:hidden;aspect-ratio:16/10;background:#ddd;border:1px solid var(--linea)}
+.mappa iframe{width:100%;height:100%;border:0;display:block}
+.dove .azioni{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* piede */
+.piede{background:var(--espresso);color:#d6cbbf;padding:56px 0 40px;font-size:16px}
+.piede-grid{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:30px}
+.piede .logo{color:#f3ece2;width:190px;margin-bottom:12px}
+.piede a{color:#f3ece2;text-decoration-color:rgba(243,236,226,.4);text-underline-offset:3px}
+.piede h4{font:700 16px/1.2 var(--titolo);color:#f3ece2;margin-bottom:10px}
+.piede ul{list-style:none;display:grid;gap:6px}
+.credito{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+
+/* barra cel */
+.barra-cel{display:none}
+@media (max-width:640px){
+ .barra-cel{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(246,241,234,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--linea);transition:transform .3s var(--ease)}
+ .barra-cel .btn{min-height:50px;padding:0 12px;font-size:16px}
+ body.menu-aperto .barra-cel{transform:translateY(110%)}
+ .piede{padding-bottom:110px}
+}
+
+/* toast anteprima */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);z-index:80;width:min(460px,calc(100% - 24px));background:var(--espresso);color:#f3ece2;border-radius:20px;padding:16px 18px;font-size:15px;line-height:1.5;box-shadow:0 20px 40px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.toast b{display:block;font-size:16px;margin-bottom:4px;color:#fff}
+.toast q{display:block;margin-top:8px;white-space:pre-wrap;font-style:normal;color:#d6cbbf;max-height:40vh;overflow:auto}
+.toast q::before,.toast q::after{content:none}
+@media (max-width:640px){.toast{bottom:84px}}
+
+/* responsive */
+@media (max-width:1000px){
+ .ben-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .ben:last-child{grid-column:1/-1}
+ .ben:last-child .ben-est{aspect-ratio:16/7}
+}
+@media (max-width:900px){
+ .ap-grid,.cons-grid,.sal-grid{grid-template-columns:minmax(0,1fr)}
+ .apertura{padding-top:104px}
+ .ovale-wrap{width:min(88%,400px)}
+ .scheda{position:static}
+ .prova-grid{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+ .prova-grid .lead{margin-inline:auto}
+ .piede-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .piede-grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+ .ben-grid{grid-template-columns:minmax(0,1fr)}
+ .ben:last-child .ben-est{aspect-ratio:4/3}
+ .targa-mini{width:118px;left:-8px;top:8px;padding:10px}
+ .targa{aspect-ratio:auto;border-radius:180px 180px 180px 180px / 230px 230px 230px 230px;padding:64px 26px 70px}
+ .targa-mini b{font-size:13px}
+ .targa-mini small{font-size:12px}
+ .freccia{display:none}
+ .lavoro{flex-basis:76%}
+ .ap-azioni .btn{flex:1 1 220px}
+ .logo{width:132px}
+}
+@media (max-width:380px){
+ .righe li{grid-template-columns:minmax(0,1fr);gap:0}
+ .piede-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ [data-rv]{opacity:1;transform:none}
+ .ovale img{transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 381 140"><g transform="translate(4.5 -35.6)" fill="currentColor"><path d="M4.8 107.7Q2.9 107.7 1.4 106.3Q0 104.9 -0.4 102.4Q-0.6 101 -0.4 99.2Q-0.2 97.5 0.6 95.5Q2 91.9 4.4 87.5Q6.8 83 9.6 78.6Q12.5 74.2 15 70.6Q17.6 66.9 19.2 64.9Q19.5 61.9 19.8 58.7Q20.1 55.5 20.5 52.1Q18.5 54.7 15.6 56Q12.8 57.3 10.1 57.5H10.1Q9.2 57.5 9.1 56.8Q9 56 10 55.9Q12.4 55.6 14.8 53.6Q17.1 51.7 18.9 48.6Q20.7 45.6 21.4 42.1Q21.4 41.5 22.4 41.2Q23.3 40.9 24.4 40.9Q25.4 40.9 26.1 41.1Q26.9 41.4 26.9 42.1Q26 46.7 25.3 50.9Q24.5 55.2 23.7 59.2Q28 54.2 31.9 50.8Q35.8 47.5 38.5 47.3Q43.4 47 46.5 49.2Q49.7 51.4 51.4 55Q53.2 58.7 53.8 62.8Q54 63.8 54.1 64.7Q54.2 65.6 54.2 66.5Q54.5 71.1 54.2 77Q53.9 82.9 53.2 88Q53.1 88.5 53 89.8Q52.8 91 53.1 91Q53.2 91 53.7 89.7Q55.2 85.6 56.6 81.7Q58 77.7 59.7 73.5Q62.1 67.3 65.2 61Q68.3 54.7 71.6 49.7Q72.9 47.7 74.5 46.7Q76.1 45.7 77.7 45.7Q79.4 45.7 80.8 47Q82.1 48.4 82.6 51.2Q82.7 51.9 82.7 52.8Q82.7 53.6 82.7 54.6Q82.4 59.4 81.7 63.4Q81 67.4 80.2 71.2Q79.4 75.1 79 79.3Q78.6 83.5 79 88.6Q79.1 89.5 79.2 90.3Q79.2 91.1 79.4 91.8Q79.9 95.2 81 96.8Q82.1 98.3 83.5 98.3Q85.1 98.3 87.1 96.7Q89 95 90.8 92.5Q92.7 90.1 94.1 87.8Q95.5 85.4 96.2 84Q96.3 83.7 96.6 83.7Q97 83.7 97.3 84Q97.6 84.3 97.4 84.8Q96.6 86.8 95 89.4Q93.4 92.1 91.6 94.5Q89.8 97 88.3 98.5Q87.2 99.6 85.7 100.3Q84.1 101 82.5 101Q80.6 101 78.8 99.9Q77.1 98.8 76.1 96.1Q75.7 95.1 75.4 94Q75.1 92.9 75 91.7Q74.3 87.5 74.5 82.3Q74.7 77.2 75.4 72.1Q76.1 66.9 76.9 62.7Q77.6 58.4 78 55.9Q78.4 54.5 78.2 53.3Q77.8 51.2 76.3 51.2Q75 51.2 73.6 52.9Q71.5 55.4 69.1 59.4Q66.8 63.4 64.5 68.2Q62.2 73 60.2 78Q58.1 83.1 56.5 87.8Q54.9 92.4 54 96Q53.6 97.5 52.8 97.5Q52.2 97.5 51.5 96.6Q50.8 95.7 50.4 94.7Q49.9 93.6 50 93.2Q50.6 90 50.8 85.3Q51 80.7 50.8 75.5Q50.5 70.2 49.8 65.4Q48.7 59 46.7 54.5Q44.6 50.1 41.1 50.1Q38.9 50.1 35.8 52.3Q32.7 54.5 29.3 58.2Q25.9 61.9 22.4 66.4Q22 68.6 21.1 72.8Q20.3 77 19.1 82.1Q17.9 87.2 16.3 92.2Q14.6 97.3 12.6 101.1Q10.9 104.5 8.8 106.1Q6.7 107.7 4.8 107.7ZM4.6 104.2Q6.9 104.2 8.8 101.5Q10.7 98.7 12.4 94.5Q14.1 90.2 15.3 85.6Q16.6 81 17.4 77.1Q18.2 73.2 18.5 71.3Q16.5 74 14.3 77.2Q12.2 80.5 10.2 83.8Q8.2 87.2 6.6 90.1Q5 93 4.1 94.9Q3.1 97.1 2.7 98.8Q2.3 100.6 2.5 101.9Q2.9 104.2 4.6 104.2ZM101.5 101.1Q99.1 101.1 97.1 99.8Q93.7 97.7 92.8 92.2Q92.5 89.9 92.7 86.9Q92.9 84.4 94 81.5Q95 78.5 96.7 75.8Q98.4 73.1 100.6 71.4Q102.8 69.7 105.3 69.7Q106.4 69.7 107.2 70Q108.3 70.4 109.2 71.5Q110.1 72.5 110.3 74.1Q110.6 75.8 109.9 76Q109.2 76.2 109.1 75.6Q109.1 75.4 109.1 75.2Q109.1 75 109.1 74.9Q109 74.1 108.5 73.4Q108 72.8 106.9 72.8Q105.6 72.8 103.8 74.5Q102.1 76.2 100.4 79.1Q98.8 81.9 97.7 85.3Q96.7 88.7 96.7 92.1Q96.7 92.6 96.7 93Q96.8 93.5 96.8 94Q97.2 96.3 98.4 97.8Q99.5 99.4 101.5 99.4Q103.9 99.4 105.8 97.2Q107.7 95.1 109 92.1Q110.2 89.1 110.7 86.8Q111.1 85 111.2 83.7Q111.2 82.4 111.1 81.5Q111 80.7 110.7 80.1Q110.5 79.5 110.3 79.1Q110 78.5 110 78.2Q109.8 77.4 110.3 76.9Q110.8 76.4 111.4 76.4Q111.9 76.4 112.6 76.8Q113.3 77 114.5 77.1Q115.7 77.2 117.1 77.2Q118.6 77.2 120.1 77.1Q121.5 77 122.6 76.7Q122.8 76.6 123.1 76.6Q123.7 76.6 123.8 77Q123.8 77.4 123.3 77.7Q120.5 79.3 118.2 79.4Q115.8 79.5 114.1 79.5Q114.7 82 114 84.8Q113.4 87.7 112.5 89.9Q111.5 92.4 110 95Q108.5 97.6 106.5 99.3Q104.4 101.1 101.5 101.1ZM146.2 110.9Q143.9 110.5 142.7 108.4Q141.4 106.3 140.9 103.2Q140.3 99.5 140.5 95.2Q140.7 90.9 141.3 87.1Q141.9 83.3 142.3 81.3Q140.7 84 138.7 87.2Q136.7 90.4 134.4 93.3Q132.1 96.2 129.9 98.1Q127.6 99.9 125.7 99.9Q124.4 99.9 122.7 99Q121 98 119.8 96.5Q118.2 94.5 117.8 92.4Q117.4 89.7 118.5 86.8Q119.7 83.9 121.7 81.2Q123.8 78.4 126.4 76.2Q128.9 73.9 131.3 72.3Q133.6 70.8 135.2 70.3Q136 70.1 136.9 69.9Q137.8 69.7 138.9 69.7Q140.2 69.7 141.5 70.1Q142.9 70.4 143.8 71.2L144.2 71.5Q145.4 66 147 60.3Q148.6 54.7 150.7 50Q152.8 45.3 155.5 42.4Q158.2 39.6 161.7 39.6Q162.1 39.6 162.5 39.6Q163 39.7 163.3 39.8Q165.6 40.3 166.7 41.5Q167.8 42.8 168 44.5Q168.2 45.7 168.1 47Q167.9 48.4 167.4 49.7Q166.1 53.6 163.7 57.4Q161.3 61.2 158.2 64.8Q155.2 68.3 152.1 71.6Q149.1 74.9 146.6 77.8Q145.9 81.3 145.4 86Q144.8 90.7 144.5 94Q144.4 96.4 144.4 98.5Q144.4 100.6 144.7 102.4Q145.2 105.7 146.6 107.8Q147.7 109.4 149 109.4Q150 109.4 150.6 108.6Q150.9 108.4 151.2 108.1Q151.4 107.8 151.8 107.5Q152.3 107.2 152.6 107.2Q153.2 107.2 152.9 108.3Q152.7 108.6 152.4 109Q152.1 109.5 151.8 110Q151.3 110.5 150.1 110.8Q148.9 111.1 147.7 111.1Q147.4 111.1 147 111Q146.6 111 146.2 110.9ZM148.3 72.1Q151.3 69.4 154.7 65.3Q158.1 61.3 160.9 56.6Q163.7 52 164.9 47.8Q165.6 45.4 165.4 44Q165.1 42.3 163.8 42.3Q162.6 42.3 160.9 43.9Q156 49.1 153.2 56.2Q150.3 63.4 148.3 72.1ZM122.9 97.5Q123.5 98.1 124.2 98.1Q125.4 98.1 127 96.8Q128.6 95.5 129 94.8Q132.8 90.7 136.4 86Q140.1 81.2 143.2 76.4Q143.4 75.5 143.5 74.7Q143.7 73.8 143.9 73Q142.5 72.4 140.8 72.4Q137.3 72.4 133.6 75Q129.9 77.6 127.2 81.1Q126.3 82.1 125 84.5Q123.6 87 122.6 89.9Q121.6 92.8 122 95.2Q122.2 96.5 122.9 97.5ZM174.8 101Q173.3 101 171.9 100.2Q170.6 99.4 169.6 97.2Q169.2 96.3 168.9 94.7Q168.6 92.5 168.7 89.8Q168.8 87.1 169.1 85.2Q168.7 85.4 167.7 87Q166.8 88.5 165.5 90.7Q164.2 92.8 162.5 94.9Q160.8 97.1 158.9 98.5Q157 99.9 154.9 99.9Q153.5 99.9 151.8 99Q150.1 98 148.9 96.5Q147.3 94.5 147 92.4Q146.6 89.7 147.7 86.8Q148.8 83.9 150.9 81.2Q153 78.4 155.5 76.2Q158 73.9 160.4 72.3Q162.8 70.8 164.4 70.3Q166 69.7 168.1 69.7Q169.3 69.7 170.7 70.1Q172 70.4 173 71.2Q173.8 71.6 174.3 72.3Q174.8 73 175 73.8Q175.1 74.6 174.5 74.3Q173.6 73.1 172.4 72.8Q171.1 72.4 169.9 72.4Q166.5 72.4 162.8 75Q159.1 77.6 156.4 81.1Q155.5 82.1 154.1 84.5Q152.8 87 151.8 89.9Q150.8 92.8 151.1 95.2Q151.3 96.5 152.1 97.5Q152.6 98.2 153.3 98.2Q154.5 98.2 156.3 96.7Q158.1 95.2 159.9 93.1Q161.7 90.9 163.2 88.9Q164.6 86.9 165.2 86Q165.6 85.5 166.6 84Q167.6 82.4 168.8 80.6Q169.9 78.8 170.9 77.5Q171.8 76.2 172.2 76.2Q172.6 76.2 173.6 76.5Q174.7 76.7 175.4 77.2Q176.2 77.7 175.9 78.5Q174.3 82.3 173.6 86.4Q172.9 90.6 173.1 93Q173 93.4 173.1 93.8Q173.1 94.1 173.2 94.5Q173.9 98.5 176.3 98.5Q177.6 98.5 179.4 96.7Q181.3 94.9 183.1 92.4Q184.9 89.9 186.4 87.6Q187.9 85.2 188.4 84Q188.6 83.7 188.9 83.7Q189.2 83.7 189.5 84.1Q189.8 84.4 189.7 84.9Q189 86.7 187.6 89.2Q186.2 91.7 184.3 94.2Q182.5 96.7 180.6 98.5Q179.7 99.5 178.1 100.2Q176.5 101 174.8 101ZM202 104.6Q197.5 104.6 193.5 102.8Q189.5 101.1 186.7 97.4Q183.9 93.8 183 88.1Q182.5 84.9 182.7 81.2Q183 75.3 184.8 69.4Q186.7 63.5 189.7 58.3Q192.8 53.1 196.8 49Q200.8 45 205.4 42.6Q210 40.3 214.9 40.3Q216.3 40.3 217.9 40.6Q221.5 41.3 223.5 43.5Q225.5 45.8 226 48.7Q226.6 52.1 225.2 55.5Q223.9 58.9 221.3 62Q218.7 65 215.5 67.4Q212.4 69.8 209.2 71.3Q206 72.8 203.3 73Q201.7 73.1 201.5 71.9Q201.4 71.3 201.9 70.7Q202.3 70 203.3 69.9Q209.9 69.2 215.1 65.2Q220.3 61.1 222.2 54.1Q222.7 52.6 222.8 51Q223 49.5 222.7 48.1Q222.4 45.9 221.1 44.3Q219.7 42.8 217.1 42.8Q214.1 42.8 210.5 44.8Q206.9 46.9 203.1 50.6Q199.4 54.3 196 59.4Q192.7 64.4 190.3 70.3Q187.9 76.3 187.2 82.9Q186.7 86.9 187.3 90.3Q188.2 96.4 192.3 99.2Q196.4 102.1 202.1 102.1Q207.1 102.1 212.8 100.1Q218.4 98.1 223.4 93.9Q228.5 89.8 231.3 83.4Q231.5 83 231.8 83Q232.2 83 232.6 83.4Q232.9 83.8 232.7 84.2Q229.4 91.4 224.3 95.9Q219.2 100.4 213.4 102.5Q207.5 104.6 202 104.6ZM253.7 101Q252.2 101 250.8 100.2Q249.4 99.4 248.5 97.2Q248.1 96.3 247.8 94.7Q247.5 92.5 247.6 89.8Q247.6 87.1 247.9 85.2Q247.5 85.4 246.6 87Q245.7 88.5 244.4 90.7Q243.1 92.8 241.4 94.9Q239.7 97.1 237.8 98.5Q235.8 99.9 233.8 99.9Q232.4 99.9 230.7 99Q229 98 227.8 96.5Q226.2 94.5 225.9 92.4Q225.4 89.7 226.6 86.8Q227.7 83.9 229.8 81.2Q231.9 78.4 234.4 76.2Q236.9 73.9 239.3 72.3Q241.7 70.8 243.2 70.3Q244.9 69.7 247 69.7Q248.2 69.7 249.6 70.1Q250.9 70.4 251.9 71.2Q252.6 71.6 253.2 72.3Q253.7 73 253.9 73.8Q254 74.6 253.3 74.3Q252.5 73.1 251.2 72.8Q250 72.4 248.8 72.4Q245.4 72.4 241.7 75Q238 77.6 235.2 81.1Q234.4 82.1 233 84.5Q231.6 87 230.6 89.9Q229.6 92.8 230 95.2Q230.2 96.5 231 97.5Q231.4 98.2 232.2 98.2Q233.4 98.2 235.2 96.7Q237 95.2 238.8 93.1Q240.6 90.9 242 88.9Q243.5 86.9 244.1 86Q244.5 85.5 245.5 84Q246.5 82.4 247.6 80.6Q248.8 78.8 249.8 77.5Q250.7 76.2 251.1 76.2Q251.5 76.2 252.5 76.5Q253.5 76.7 254.3 77.2Q255.1 77.7 254.8 78.5Q253.2 82.3 252.5 86.4Q251.8 90.6 251.9 93Q251.9 93.4 252 93.8Q252 94.1 252.1 94.5Q252.7 98.5 255.1 98.5Q256.4 98.5 258.3 96.7Q260.2 94.9 262 92.4Q263.8 89.9 265.3 87.6Q266.8 85.2 267.3 84Q267.5 83.7 267.7 83.7Q268.1 83.7 268.4 84.1Q268.7 84.4 268.5 84.9Q267.9 86.7 266.5 89.2Q265.1 91.7 263.2 94.2Q261.4 96.7 259.5 98.5Q258.6 99.5 257 100.2Q255.4 101 253.7 101ZM256.5 134.2Q255.4 134.2 255.3 133.2Q255.2 132.8 255.4 132.1Q256 129.5 257.1 124.3Q258.1 119.2 259.3 112.6Q260.6 105.9 261.8 98.9Q262.8 92.7 263.8 86.8Q264.8 80.9 265.3 76.2Q265.9 71.4 265.5 68.8Q265.3 68 266.2 67.8Q267.2 67.7 268 67.7Q270.9 67.7 271.2 69.9Q271.5 71.7 270.2 74.6Q269.2 77.5 268.5 80.5Q267.9 83.6 267.3 86.8Q268.9 83.6 270.2 80.5Q271.5 77.4 273.5 75.2Q275.1 73.5 276.8 72.5Q278.5 71.4 280.7 71.4Q282.9 71.4 285.3 72.7Q287.8 73.9 288.5 76.6Q288.7 76.9 288.7 77.2Q288.8 77.6 288.8 77.9Q289.4 81.4 288.2 84.8Q286.9 88.1 285 90.7Q283 93.3 281.2 94.9Q279.6 96.1 277.4 97.5Q275.2 98.9 272.6 99.9Q270.1 100.9 267.6 100.9Q266 100.9 264.9 100.5Q264.3 103.5 263.6 108.2Q262.9 113 262.3 117.6Q262.1 119.6 262.4 120.8Q262.8 122.1 262.5 124Q262.3 126 262 127.8Q261.7 129.7 261.2 131.4Q261.1 131.8 260.3 132.5Q259.5 133.2 258.4 133.7Q257.3 134.2 256.5 134.2ZM265.4 98.9Q268.1 98.9 270.9 97.4Q273.7 95.9 276.2 93.4Q278.7 90.9 280.6 88Q282.5 85 283.5 82.2Q284.7 79 284.3 76.3Q283.8 73.2 281.5 73.2Q280.9 73.2 280 73.5Q279.2 73.7 278.2 74.4Q274.1 77.2 271.8 81Q269.5 84.7 268.1 89.2Q266.8 93.7 265.4 98.9ZM302.3 101.5Q298.4 101.5 295.2 99.4Q292 97.3 291.4 93Q291 90.7 291.7 87.4Q292.1 85.1 294 82.1Q295.8 79.1 298.5 76.2Q301.1 73.4 304 71.6Q306.9 69.7 309.5 69.7Q310.4 69.7 311.2 70Q312.8 70.6 313.6 71.9Q314.3 73.2 314.6 74.6Q314.8 75.9 314.6 77.1Q314.5 78.3 314.1 79.2Q313 81.9 310.4 84Q307.9 86.1 305.1 87.3Q302.3 88.5 300.5 88.7H300.3Q299.2 88.7 299 87.9Q299 87.4 299.7 87.4Q301.7 87.2 304.5 85.2Q307.3 83.1 309.4 80.9Q310.2 79.9 311.4 78.1Q312.5 76.3 312.2 74.6Q311.9 72.8 310.5 72.8Q309.7 72.8 309 73.2Q308.2 73.6 307.7 73.8Q305.4 75.2 302.9 78.2Q300.4 81.1 298.5 84.8Q296.6 88.4 296.3 92.1Q296.1 92.9 296.2 93.7Q296.2 94.4 296.3 95.1Q296.7 97.5 298.2 98.5Q299.7 99.5 301.6 99.5Q304.4 99.5 307.2 98Q310 96.6 312.5 94.3Q314.9 92 316.9 89.3Q318.8 86.7 320 84.2Q320.2 83.8 320.6 83.8Q320.9 83.7 321 83.9Q321.4 84 321.5 84.5Q321.5 84.9 321.4 85.3Q319.6 89.2 316.8 92.9Q314 96.6 310.3 99Q306.6 101.5 302.3 101.5ZM324.3 101Q320.7 101 318.9 98.9Q317.2 96.8 316.7 93.7Q316.2 90.8 316.7 86.4Q317.1 82 318.2 76.9Q319.3 71.8 320.7 66.8Q322 61.7 323.6 57.4Q325.1 53.2 326.3 50.6Q327.5 48.1 329 45.6Q330.5 43.1 332.6 41.4Q334.6 39.7 337.5 39.7Q339.5 39.7 341.1 40.9Q342.7 42.2 343.1 44.7Q343.3 45.7 343.2 47Q343.1 48.3 342.7 49.7Q339.1 60.3 333.3 69.3Q327.5 78.3 320.6 86Q320.5 87.5 320.4 88.7Q320.3 89.9 320.2 90.6Q320.2 91.1 320.3 91.7Q320.4 92.2 320.5 92.7Q320.9 95.1 321.8 96.9Q322.8 98.7 324.4 98.7Q326 98.7 328 97Q330 95.2 331.9 92.7Q333.8 90.1 335.3 87.7Q336.8 85.3 337.4 84Q337.6 83.7 337.9 83.7Q338.2 83.7 338.5 84.1Q338.8 84.5 338.6 85.1Q338 86.8 336.5 89.3Q335 91.8 333.1 94.3Q331.2 96.9 329.4 98.8Q327 101 324.3 101ZM321.2 82Q324 79.4 326.9 75.2Q329.7 71.1 332.4 66.2Q335 61.3 337 56.5Q339 51.7 340.1 47.8Q340.5 46.7 340.5 45.8Q340.6 45 340.5 44.3Q340.2 42.4 338.8 42.4Q337.6 42.4 336.1 43.9Q332.1 48.1 329.2 54.6Q326.3 61.2 324.3 68.4Q322.4 75.6 321.2 82ZM341.4 101Q337.8 101 336 98.9Q334.3 96.8 333.8 93.7Q333.3 90.8 333.8 86.4Q334.2 82 335.3 76.9Q336.4 71.8 337.8 66.8Q339.2 61.7 340.7 57.4Q342.2 53.2 343.4 50.6Q344.6 48.1 346.1 45.6Q347.6 43.1 349.7 41.4Q351.7 39.7 354.7 39.7Q356.6 39.7 358.2 40.9Q359.9 42.2 360.3 44.7Q360.4 45.7 360.3 47Q360.2 48.3 359.8 49.7Q356.2 60.3 350.4 69.3Q344.6 78.3 337.7 86Q337.6 87.5 337.5 88.7Q337.4 89.9 337.3 90.6Q337.3 91.1 337.4 91.7Q337.5 92.2 337.6 92.7Q338 95.1 339 96.9Q339.9 98.7 341.6 98.7Q343.1 98.7 345.1 97Q347.1 95.2 349 92.7Q350.9 90.1 352.4 87.7Q354 85.3 354.5 84Q354.7 83.7 355 83.7Q355.3 83.7 355.6 84.1Q355.9 84.5 355.7 85.1Q355.1 86.8 353.6 89.3Q352.2 91.8 350.2 94.3Q348.3 96.9 346.5 98.8Q344.2 101 341.4 101ZM338.3 82Q341.1 79.4 344 75.2Q346.9 71.1 349.5 66.2Q352.1 61.3 354.1 56.5Q356.1 51.7 357.2 47.8Q357.6 46.7 357.7 45.8Q357.7 45 357.6 44.3Q357.3 42.4 355.9 42.4Q354.7 42.4 353.2 43.9Q349.2 48.1 346.3 54.6Q343.4 61.2 341.4 68.4Q339.5 75.6 338.3 82ZM360.9 65.2Q359.8 65.2 358.5 64.9Q357.3 64.7 357 63.1Q357 62.8 358 61.7Q359 60.6 360 59.4Q361.1 58.3 361.3 58.1Q362.5 56.7 362.9 56.7Q363.3 56.7 363.1 58Q362.9 59.3 363 60.3Q363.1 60.8 362.8 62Q362.5 63.2 361.9 64.2Q361.4 65.2 360.9 65.2ZM357.2 101Q355.7 101 354.3 100.2Q352.9 99.4 352 97.2Q351.9 96.9 351.8 96.6Q351.7 96.3 351.6 95.9Q351.3 93.9 351.6 90.9Q351.9 87.9 352.6 85.1Q352.2 85.9 351.7 87.1Q351.2 88.2 350.2 90Q349.9 90.4 349.4 90.4Q348.8 90.4 348.7 89.6Q348.6 89 348.9 88.6Q350.6 85.3 352 82.7Q353.3 80.1 353.9 78.3Q353.9 78.2 353.8 78.2Q353.8 78.1 353.7 78Q353.7 77.7 353.9 77.1Q354.2 74.7 354.6 73.1Q355.1 71.4 355.9 71.2Q356.1 71.2 356.3 71.2Q356.4 71.1 356.6 71.1Q357.5 71.1 358.4 71.6Q359.2 72.1 359.4 73.1Q359.5 74 359.2 75.3Q358.8 76.6 358.3 78.5Q357.1 83.1 356.2 86.8Q355.3 90.6 355.5 93Q355.5 93.4 355.6 93.8Q355.6 94.1 355.7 94.5Q356.3 98.5 358.6 98.5Q359.9 98.5 361.8 96.8Q363.7 95 365.5 92.5Q367.3 89.9 368.8 87.6Q370.3 85.2 370.8 84Q371 83.7 371.2 83.7Q371.6 83.7 371.9 84Q372.1 84.3 372 84.8Q371.5 86.5 370.1 89Q368.6 91.6 366.8 94.2Q364.9 96.7 363 98.5Q362.1 99.5 360.5 100.2Q359 101 357.2 101Z"/><path transform="translate(253.2 158.6)" d="M2.5 1Q2.2 1 1.8 0.9Q1.4 0.8 1.1 0.7Q0.8 0.6 0.8 0.5Q0.7 0.5 1 0.4Q1.3 0.4 2 0.4Q2.7 0.4 3.5 -0.1Q4.3 -0.5 5 -1.1Q5.7 -1.6 6.2 -2.1Q6.9 -2.8 7.7 -4Q8.4 -5.2 8.6 -6.6Q8.6 -6.8 8.6 -7.2Q8.7 -7.6 8.6 -8Q8.5 -8.4 8.4 -8.7Q8.2 -8.9 7.9 -8.9Q7.3 -8.9 6.7 -8.5Q6.2 -8.2 5.7 -7.7Q5.2 -7.2 4.9 -6.7Q4.6 -6.4 4.2 -5.8Q3.8 -5.2 3.4 -4.5Q3 -3.7 2.9 -3Q2.7 -2.2 2.9 -1.7Q2.9 -1.5 2.9 -1.1Q2.8 -0.7 2.5 -0.7Q2.2 -0.7 1.8 -1.3Q1.5 -1.6 1.4 -2.4Q1.3 -3.2 1.3 -4.1Q1.3 -5 1.3 -5.6Q1.1 -5.2 0.9 -4.7Q0.8 -4.3 0.2 -3.4Q0.2 -3.3 0 -3.3Q-0.2 -3.3 -0.2 -3.5Q-0.3 -3.7 -0.2 -3.9Q0.6 -5.4 1.2 -6.5Q1.7 -7.7 1.8 -8.1Q1.9 -8.8 2.1 -10Q2.3 -11.1 2.6 -12.4Q2.9 -13.6 3.3 -14.8Q3.6 -16 4 -16.9Q4.3 -17.7 4.7 -18.5Q5.2 -19.3 5.8 -19.8Q6.5 -20.4 7.3 -20.4Q7.6 -20.4 8 -20.3Q8.1 -20.3 8.2 -20.2L8.5 -20.1Q8.6 -20.1 8.6 -20.1Q8.6 -20.1 8.7 -20Q9.6 -19.4 9.7 -18.4Q9.9 -17.6 9.6 -16.6Q9.3 -15.6 8.6 -14.4Q7.9 -13.2 6.9 -11.9Q5.9 -10.6 4.9 -9.4Q3.8 -8.3 2.9 -7.4Q2.7 -6.8 2.6 -6Q2.5 -5.1 2.5 -4.2Q2.9 -5.2 3.5 -6.2Q4.1 -7.1 4.6 -7.7Q5.3 -8.5 6.1 -9.1Q6.9 -9.6 7.6 -9.6Q8 -9.6 8.5 -9.3Q9.1 -9 9.6 -8.6Q10.1 -8.2 10.2 -7.7Q10.2 -7.6 10.2 -7.5Q10.3 -7.4 10.3 -7.3Q10.4 -6.4 10.1 -5.5Q9.9 -4.5 9.3 -3.7Q8.8 -2.8 8.2 -2.1Q7.6 -1.5 7.1 -1Q6.1 -0.2 5 0.4Q3.8 1 2.5 1ZM3 -8.8Q4.2 -9.8 5.3 -11.2Q6.4 -12.6 7.3 -14.1Q8.3 -15.7 8.7 -17Q9.1 -17.8 8.9 -18.6Q8.9 -19 8.7 -19.2Q8.5 -19.5 8.2 -19.5Q8 -19.5 7.8 -19.3Q7.5 -19.2 7.2 -18.9Q6.2 -17.8 5.4 -16.1Q4.6 -14.5 4 -12.6Q3.5 -10.7 3 -8.8ZM13.1 12.5Q12.7 12.4 12.5 12.3Q11.9 11.9 11.5 11.5Q11.2 11.1 11.2 10.6Q11 9.8 11.4 8.9Q11.7 8 12.2 7.1Q12.8 6.1 13.8 5Q14.7 3.9 15.8 3Q16.9 2 17.7 1.3Q18 0.1 18.3 -1.3Q18.6 -2.6 18.9 -3.9Q19.2 -5.2 19.4 -6.2Q19.6 -7.3 19.7 -7.9Q19.3 -7.2 18.9 -6.2Q18.4 -5.3 17.9 -4.2Q17.3 -3.1 16.7 -2.2Q16.1 -1.2 15.3 -0.6Q14.6 -0 13.8 -0Q12.7 -0 12.1 -0.7Q11.5 -1.4 11.4 -2.4Q11.3 -3.1 11.3 -3.7Q11.4 -4.4 11.5 -5Q11.6 -5.4 11.9 -6.1Q12.2 -6.8 12.6 -7.5Q13 -8.2 13.4 -8.7Q13.8 -9.1 14.3 -9.1Q14.9 -9.1 15.2 -8.7Q15.6 -8.2 15.4 -8.1Q15 -7.7 14.4 -6.9Q13.8 -6.2 13.3 -5.2Q13.2 -4.9 13 -4.3Q12.9 -3.7 12.8 -3.1Q12.7 -2.4 12.8 -1.9Q12.8 -1.6 12.9 -1.4Q13 -1.2 13.2 -1.1Q13.4 -0.9 13.7 -0.9Q14.1 -0.9 14.6 -1.2Q15.1 -1.5 15.4 -2Q16.8 -3.8 17.8 -5.8Q18.7 -7.8 19.8 -9.8Q19.9 -10.1 20.3 -10.1Q20.7 -10.1 21.3 -9.8Q21.9 -9.5 21.8 -9.3Q21.7 -8.6 21.4 -7.5Q21.2 -6.4 20.9 -5.1Q20.6 -3.8 20.3 -2.5Q20 -1.2 19.8 -0.2Q20.1 -0.4 20.9 -1.2Q21.6 -2 22.5 -3.2Q23.4 -4.4 24.1 -5.6Q24.2 -5.8 24.3 -5.8Q24.5 -5.8 24.5 -5.6Q24.6 -5.3 24.5 -5Q24.1 -4.4 23.5 -3.4Q22.9 -2.5 22.1 -1.6Q21.4 -0.6 20.7 0.1Q19.9 0.9 19.4 1.3Q18.8 3.5 18.3 5.5Q17.8 7.5 17.3 8.7Q16.9 9.6 16.4 10.5Q15.9 11.4 15.2 12Q14.5 12.5 13.6 12.5Q13.5 12.5 13.4 12.5Q13.3 12.5 13.1 12.5ZM13.1 11.7Q13.3 11.7 13.6 11.6Q13.9 11.4 14.2 11Q15.2 10 15.7 8.6Q16.3 7.1 16.6 5.6Q17 4 17.3 2.6Q16.4 3.6 15.1 4.9Q13.9 6.3 13 7.6Q12.4 8.4 12.2 9.2Q12 10 12.1 10.6Q12.3 11.7 13.1 11.7ZM51.7 6.2Q51.4 6.2 51.1 6.2Q50.8 6.1 50.4 6.1Q48.4 5.6 46.6 4.5Q44.8 3.4 43.3 2Q41.8 0.5 40.5 -1.1Q39.2 -2.7 38.1 -4.1Q37.1 -5.6 36.1 -6.7Q36.1 -6.9 36 -6.8Q35.9 -6.8 35.9 -6.8Q35.5 -5.3 35.2 -4.1Q34.8 -2.9 34.7 -2.1Q34.6 -1.4 34.6 -1.1Q34.7 -0.6 35 -0.6Q35.4 -0.6 35.8 -1.2Q36 -1.7 36.3 -2.1Q36.5 -2.4 36.7 -2.4Q36.7 -2.3 36.7 -2.3Q36.8 -2.1 36.6 -1.8Q36.5 -1.5 36.4 -1.5Q36.3 -1.2 36 -0.6Q35.8 0 35.5 0.5Q35.2 0.9 34.8 0.9Q34.7 0.9 34.4 0.9Q34.2 0.8 33.9 0.7Q33.6 0.6 33.6 0.4Q33.4 -0.2 33.6 -1.4Q33.7 -2.6 34.1 -4Q34.4 -5.4 34.8 -6.8Q34.3 -6.9 34.1 -7Q33.8 -7.2 33.7 -7.7Q33.7 -8 33.9 -8.3Q34 -8.5 34.5 -8.5Q34.7 -8.5 34.9 -8.5Q35.1 -8.4 35.2 -8.2Q35.6 -9.2 35.8 -10.1Q36.1 -10.9 36.2 -11.4Q36.3 -11.8 36.3 -12.1Q36.3 -12.3 36.3 -12.4Q36.3 -12.6 36.2 -12.8Q36.2 -13.2 36.5 -13.9Q36.7 -14.6 37.2 -15.2Q37.6 -15.9 38.2 -16.4Q38.7 -16.8 39.3 -16.8Q39.5 -16.8 39.9 -16.7Q40.2 -16.6 40.6 -16.4Q41 -16.1 41.1 -15.7Q41.2 -15.6 41.2 -15.5Q41.2 -15.4 41.2 -15.4Q41.1 -15.4 41 -15.4Q40.9 -15.5 40.8 -15.5Q40 -15.5 39.2 -14.3Q38.4 -13.2 37.6 -11.4Q36.8 -9.7 36.2 -7.8Q36.4 -7.7 36.6 -7.7Q36.8 -7.6 37.1 -7.6Q37.2 -7.6 37.3 -7.6Q37.4 -7.6 37.5 -7.7Q39.3 -7.9 41.2 -8.5Q43 -9.1 44.6 -10.1Q46.1 -11.1 47 -12.4Q47.8 -13.7 47.6 -15Q47.4 -16 46.7 -16.8Q45.9 -17.7 44.4 -18.1Q43.6 -18.4 42.5 -18.5Q41.5 -18.7 40.3 -18.7Q38.4 -18.7 36.5 -18.3Q34.6 -17.9 33 -17.2Q31.4 -16.4 30.4 -15.2Q29.4 -14.1 29.4 -12.5Q29.5 -11.7 29.9 -11.2Q30.3 -10.7 30.9 -10.5Q31.4 -10.2 31.7 -10Q32 -9.8 32 -9.7Q32 -9.4 31.6 -9.5Q31.2 -9.6 30.6 -10Q29.9 -10.3 29.3 -11Q28.8 -11.7 28.6 -12.5Q28.6 -12.7 28.6 -12.8Q28.6 -13 28.6 -13.1Q28.6 -13.1 28.6 -13.3Q28.5 -13.5 28.5 -13.6Q28.5 -14.7 29.1 -15.6Q29.6 -16.6 30.4 -17.3Q31.2 -18 32 -18.5Q33.2 -19.2 35.1 -19.7Q36.9 -20.2 39 -20.2Q40.3 -20.2 41.6 -20Q42.9 -19.8 44.2 -19.3Q46 -18.7 47.1 -17.3Q48.2 -16 48.4 -14.5Q48.5 -13.1 47.9 -12Q47.4 -10.9 46.4 -10Q45.3 -9.2 44 -8.6Q42.8 -8 41.4 -7.7Q40.3 -7.4 39.1 -7.2Q37.9 -7 36.8 -7Q38.3 -5.2 39.8 -3.3Q41.4 -1.5 43 0.1Q44.7 1.7 46.6 2.8Q48.5 3.9 50.7 4.4Q51.1 4.5 51.6 4.5Q52.4 4.5 53.1 4.2Q53.8 4 54.2 3.4Q54.6 2.8 54.4 1.9Q54.4 1.7 54.4 1.5Q54.3 1.4 54.3 1.2Q54.2 1.1 54.2 1.1Q54.2 1.1 54.2 1Q54.1 0.7 54.4 0.7Q54.6 0.7 54.8 1.2Q55 1.7 55.1 2.2Q55.1 2.7 55.1 3.1Q55.1 3.6 55.1 3.9Q55 4.9 54 5.5Q53 6.2 51.7 6.2ZM49.4 0.5Q48 0.5 47 -0.2Q45.9 -0.9 45.6 -2.4Q45.5 -3.2 45.7 -4.3Q45.9 -5.1 46.5 -6.1Q47.2 -7.1 48.1 -8.1Q49 -9 49.9 -9.7Q50.9 -10.3 51.8 -10.3Q52.1 -10.3 52.4 -10.2Q52.9 -10 53.2 -9.6Q53.5 -9.1 53.5 -8.6Q53.6 -8.2 53.6 -7.8Q53.5 -7.4 53.4 -7.1Q53 -6.2 52.1 -5.4Q51.3 -4.7 50.3 -4.3Q49.4 -3.9 48.7 -3.8H48.7Q48.3 -3.8 48.3 -4.1Q48.2 -4.3 48.5 -4.3Q49.2 -4.4 50.1 -5Q51.1 -5.7 51.8 -6.5Q52.1 -6.8 52.4 -7.4Q52.8 -8.1 52.7 -8.6Q52.6 -9.2 52.1 -9.2Q51.9 -9.2 51.6 -9.1Q51.4 -9 51.2 -8.9Q50.4 -8.4 49.6 -7.4Q48.7 -6.4 48.1 -5.2Q47.4 -3.9 47.3 -2.7Q47.3 -2.4 47.3 -2.2Q47.3 -1.9 47.3 -1.7Q47.5 -0.9 48 -0.5Q48.5 -0.2 49.1 -0.2Q50.1 -0.2 51 -0.7Q52 -1.2 52.8 -1.9Q53.7 -2.7 54.3 -3.6Q55 -4.5 55.4 -5.4Q55.5 -5.5 55.6 -5.5Q55.7 -5.5 55.7 -5.5Q55.9 -5.4 55.9 -5.3Q55.9 -5.1 55.9 -5Q55.3 -3.7 54.3 -2.4Q53.4 -1.2 52.1 -0.3Q50.8 0.5 49.4 0.5ZM54.8 0.4Q54.6 0.4 54.6 0.2Q54.7 0 54.8 -0.7Q54.9 -1.5 55.1 -2.5Q55.2 -3.5 55.3 -4.6Q55.5 -5.7 55.6 -6.6Q55.7 -7.6 55.8 -8.1Q55.9 -8.3 55.9 -8.7Q55.9 -9.1 56 -9.4Q56.1 -9.8 56.6 -9.8Q57.5 -9.8 57.6 -9.3Q57.6 -9.1 57.5 -8.7Q57.3 -7.8 57.1 -6.6Q56.9 -5.4 56.7 -4.4Q56.5 -3.3 56.5 -2.7Q56.7 -3.2 57.2 -4.1Q57.7 -5 58.4 -6Q59 -7 59.8 -8Q60.5 -8.9 61.2 -9.5Q61.9 -10.1 62.4 -10.1Q63.1 -10.1 63.3 -9.2Q63.3 -8.9 63.3 -8.3Q63.1 -7.4 62.9 -6.6Q62.6 -5.8 62.4 -5Q62.1 -3.4 62.2 -2.4Q62.2 -2.2 62.2 -2.1Q62.2 -2 62.2 -1.9Q62.4 -0.5 63.2 -0.5Q63.7 -0.5 64.3 -1.1Q64.9 -1.7 65.6 -2.6Q66.2 -3.4 66.7 -4.2Q67.2 -5 67.3 -5.4Q67.4 -5.5 67.5 -5.5Q67.6 -5.5 67.7 -5.4Q67.8 -5.3 67.8 -5.2Q67.6 -4.6 67.1 -3.7Q66.6 -2.9 66 -2Q65.4 -1.1 64.7 -0.5Q64.4 -0.2 63.8 0.1Q63.2 0.4 62.5 0.3Q61.7 0.2 61.2 -0.3Q60.8 -0.9 60.7 -1.7Q60.5 -2.6 60.7 -3.6Q60.8 -4.7 61 -5.6Q61.3 -6.5 61.4 -7Q61.6 -7.5 61.5 -7.8Q61.5 -8.1 61.3 -8.1Q61.1 -8.1 60.7 -7.8Q60.4 -7.5 59.8 -6.7Q59.2 -6.1 58.7 -5Q58.1 -4 57.6 -2.9Q57.1 -1.8 56.7 -1.1Q56.3 -0.3 56.1 -0.1Q56 -0 55.5 0.2Q55 0.4 54.8 0.4ZM76 0.3Q75.5 0.3 75 0.1Q74.5 -0.2 74.2 -1Q74.1 -1.3 74 -1.8Q73.9 -2.6 73.9 -3.5Q73.9 -4.4 74 -5Q73.9 -5 73.6 -4.4Q73.3 -3.9 72.8 -3.2Q72.4 -2.4 71.8 -1.7Q71.2 -1 70.6 -0.5Q69.9 -0 69.2 -0Q68.7 -0 68.2 -0.4Q67.6 -0.7 67.2 -1.2Q66.6 -1.9 66.5 -2.6Q66.4 -3.5 66.8 -4.5Q67.1 -5.5 67.8 -6.4Q68.6 -7.3 69.4 -8.1Q70.3 -8.9 71.1 -9.4Q71.9 -9.9 72.4 -10.1Q73 -10.3 73.7 -10.3Q74.1 -10.3 74.6 -10.2Q75 -10.1 75.4 -9.8Q75.6 -9.7 75.8 -9.4Q76 -9.2 76 -8.9Q76.1 -8.6 75.9 -8.7Q75.6 -9.1 75.1 -9.3Q74.7 -9.4 74.3 -9.4Q73.1 -9.4 71.9 -8.5Q70.6 -7.6 69.7 -6.4Q69.4 -6.1 68.9 -5.3Q68.5 -4.4 68.1 -3.4Q67.8 -2.4 67.9 -1.6Q68 -1.2 68.3 -0.9Q68.4 -0.6 68.7 -0.6Q69.1 -0.6 69.7 -1.1Q70.3 -1.6 70.9 -2.4Q71.5 -3.1 72 -3.8Q72.5 -4.5 72.7 -4.8Q72.8 -4.9 73.2 -5.5Q73.5 -6 73.9 -6.6Q74.3 -7.2 74.6 -7.7Q75 -8.1 75.1 -8.1Q75.2 -8.1 75.6 -8Q75.9 -7.9 76.2 -7.8Q76.4 -7.6 76.3 -7.3Q75.8 -6 75.6 -4.6Q75.3 -3.2 75.4 -2.4Q75.4 -2.2 75.4 -2.1Q75.4 -2 75.4 -1.9Q75.7 -0.5 76.5 -0.5Q76.9 -0.5 77.5 -1.1Q78.2 -1.7 78.8 -2.6Q79.4 -3.4 79.9 -4.2Q80.4 -5 80.6 -5.4Q80.7 -5.5 80.8 -5.5Q80.9 -5.5 81 -5.4Q81.1 -5.3 81 -5.1Q80.8 -4.5 80.3 -3.7Q79.8 -2.8 79.2 -2Q78.6 -1.1 78 -0.5Q77.6 -0.2 77.1 0.1Q76.5 0.3 76 0.3ZM82.5 0.3Q82 0.3 81.5 0.1Q81 -0.2 80.7 -1Q80.7 -1.1 80.6 -1.2Q80.6 -1.3 80.6 -1.4Q80.5 -2.1 80.6 -3.1Q80.7 -4.1 80.9 -5.1Q80.8 -4.8 80.6 -4.4Q80.4 -4 80.1 -3.4Q80 -3.3 79.8 -3.3Q79.6 -3.3 79.6 -3.5Q79.5 -3.7 79.6 -3.9Q80.2 -5 80.7 -5.9Q81.1 -6.8 81.3 -7.4Q81.3 -7.4 81.4 -7.8Q81.6 -8.2 81.7 -8.8Q81.5 -8.8 81.4 -8.8Q81.2 -8.7 81.1 -8.7Q80.9 -8.7 80.7 -8.9Q80.5 -9.1 80.6 -9.5Q80.7 -9.9 81.1 -10Q81.6 -10.1 82 -10.1Q82 -10.2 82.1 -10.2Q82.3 -10.9 82.6 -11.6Q82.8 -12.3 82.9 -12.8Q83 -13.3 83 -13.3Q83.5 -14.4 83.6 -14.8Q83.7 -15.1 84 -15.2Q84.3 -15.2 84.7 -15.2Q85 -15.1 85.2 -14.9Q85.3 -14.7 85.3 -14.5Q85.4 -14.2 85.3 -13.9Q85.2 -13.6 85.2 -13.5Q85.1 -13.2 84.9 -13.1Q84.7 -13.1 84.6 -12.7Q84.4 -12.1 84.2 -11.3Q84 -10.6 83.7 -9.9L84.1 -9.9Q84.7 -10 85.4 -10.1Q86 -10.2 86.8 -10.2Q86.9 -10.2 87.1 -10.1Q87.3 -10.1 87.3 -10Q87.3 -9.8 86.6 -9.6Q86.3 -9.5 85.4 -9.3Q84.4 -9.1 83.4 -9Q83.2 -8.4 83.1 -7.9Q82.9 -7.5 82.8 -7.3Q82.4 -5.7 82.1 -4.5Q81.8 -3.2 81.9 -2.4Q81.9 -2.2 81.9 -2.1Q81.9 -2 82 -1.9Q82.2 -0.5 82.9 -0.5Q83.4 -0.5 84 -1.1Q84.7 -1.7 85.3 -2.6Q85.9 -3.4 86.4 -4.2Q86.9 -5 87.1 -5.4Q87.2 -5.5 87.2 -5.5Q87.4 -5.5 87.4 -5.4Q87.5 -5.3 87.5 -5.2Q87.3 -4.6 86.8 -3.7Q86.4 -2.9 85.7 -2Q85.1 -1.1 84.5 -0.5Q84.1 -0.2 83.6 0.1Q83.1 0.3 82.5 0.3ZM95.8 0.3Q95.3 0.3 94.9 0.1Q94.4 -0.2 94.1 -1Q93.9 -1.3 93.8 -1.8Q93.7 -2.6 93.7 -3.5Q93.8 -4.4 93.9 -5Q93.7 -5 93.4 -4.4Q93.1 -3.9 92.7 -3.2Q92.2 -2.4 91.6 -1.7Q91.1 -1 90.4 -0.5Q89.8 -0 89.1 -0Q88.6 -0 88 -0.4Q87.4 -0.7 87 -1.2Q86.5 -1.9 86.4 -2.6Q86.2 -3.5 86.6 -4.5Q87 -5.5 87.7 -6.4Q88.4 -7.3 89.3 -8.1Q90.1 -8.9 90.9 -9.4Q91.7 -9.9 92.3 -10.1Q92.8 -10.3 93.6 -10.3Q94 -10.3 94.4 -10.2Q94.9 -10.1 95.2 -9.8Q95.5 -9.7 95.7 -9.4Q95.8 -9.2 95.9 -8.9Q95.9 -8.6 95.7 -8.7Q95.4 -9.1 95 -9.3Q94.6 -9.4 94.2 -9.4Q93 -9.4 91.7 -8.5Q90.5 -7.6 89.6 -6.4Q89.3 -6.1 88.8 -5.3Q88.3 -4.4 88 -3.4Q87.6 -2.4 87.8 -1.6Q87.9 -1.2 88.1 -0.9Q88.3 -0.6 88.5 -0.6Q88.9 -0.6 89.5 -1.1Q90.1 -1.6 90.8 -2.4Q91.4 -3.1 91.9 -3.8Q92.4 -4.5 92.6 -4.8Q92.7 -4.9 93 -5.5Q93.4 -6 93.8 -6.6Q94.2 -7.2 94.5 -7.7Q94.8 -8.1 94.9 -8.1Q95.1 -8.1 95.4 -8Q95.8 -7.9 96 -7.8Q96.3 -7.6 96.2 -7.3Q95.6 -6 95.4 -4.6Q95.2 -3.2 95.2 -2.4Q95.2 -2.2 95.2 -2.1Q95.3 -2 95.3 -1.9Q95.5 -0.5 96.3 -0.5Q96.8 -0.5 97.4 -1.1Q98 -1.7 98.7 -2.6Q99.3 -3.4 99.8 -4.2Q100.3 -5 100.4 -5.4Q100.5 -5.5 100.6 -5.5Q100.7 -5.5 100.8 -5.4Q100.9 -5.3 100.9 -5.1Q100.7 -4.5 100.2 -3.7Q99.7 -2.8 99.1 -2Q98.4 -1.1 97.8 -0.5Q97.5 -0.2 96.9 0.1Q96.4 0.3 95.8 0.3Z"/></g></symbol></svg>
+<header class="testata" id="testata">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="ModaCapelli by Renata, torna su"><svg class="logo-svg" viewBox="0 0 381 140" role="img" aria-label="ModaCapelli by Renata"><use href="#logo"/></svg></a>
+  <nav class="menu" id="menu" aria-label="Menu principale">
+   <a href="#colore">Colore</a>
+   <a href="#consulenza">Consulenza</a>
+   <a href="#benessere">Benessere</a>
+   <a href="#salone">Il salone</a>
+   <a class="btn btn-scuro" href="tel:+39031273151" data-ev="tel_menu"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> 031 273151</a>
+  </nav>
+  <button class="panino" id="panino" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+ </div>
+</header>
+
+<main id="top">
+ <section class="apertura">
+  <div class="wrap ap-grid">
+   <div>
+    <p class="occhiello" data-rv>Parrucchieri in Piazza Volta, Como</p>
+    <h1 data-rv style="--d:.08s">Tagli moda e colore, <em>su misura</em> per te.</h1>
+    <p class="lead" data-rv style="--d:.16s">Stilisti specializzati in tagli moda, estensioni e trattamenti benessere per cute e capelli. Ci trovi in Piazza Alessandro Volta 17, con orario continuato dal martedì al sabato.</p>
+    <div class="ap-azioni" data-rv style="--d:.24s">
+     <a class="btn btn-rosso" href="#consulenza">Prepara la consulenza <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+     <a class="btn btn-linea" href="tel:+39031273151" data-ev="tel_hero"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> Chiama il salone</a>
+    </div>
+    <div class="ap-segni" data-rv style="--d:.32s">
+     <span class="voto"><svg viewBox="0 0 120 24" aria-hidden="true"><path transform="translate(0 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(24 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(48 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(72 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(96 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/></svg> <span><b>4,8</b> su Google</span></span>
+     <span><b>Orario continuato</b>, anche in pausa pranzo</span>
+    </div>
+   </div>
+   <div data-rv style="--d:.12s">
+    <div class="ovale-wrap">
+     <div class="ovale" id="ovale">
+      <img class="on" src="img/capolavoro-martina.jpg" width="800" height="1067" alt="Capelli lunghi ramati e mossi, in Piazza Volta" data-firma="Capolavoro by Martina">
+      <img src="img/biondo-onde.jpg" width="800" height="1052" alt="Biondo con onde morbide" data-firma="Biondo e onde morbide" loading="lazy">
+      <img src="img/cambio-look.jpg" width="800" height="1066" alt="Taglio bob castano" data-firma="Cambio look" loading="lazy">
+      <img src="img/luce-capelli.jpg" width="800" height="1067" alt="Castano con schiariture luminose" data-firma="Un po' di luce sui capelli" loading="lazy">
+     </div>
+     <p class="ovale-firma" aria-live="polite"><i>Dal nostro Instagram:</i> <span id="firma">Capolavoro by Martina</span></p>
+     <div class="targa-mini" id="targaMini" aria-live="polite"><span class="pallino"></span><b id="tmStato">Orario continuato</b><small id="tmOra">mar - sab</small></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <div class="nastro" aria-hidden="true">
+  <div class="nastro-in">
+   <span>Blonde</span><span>Browns</span><span>Reds</span><span>Highlights</span><span>Crazy colors</span><span>Cuts</span><span>Silver glow</span><span>Estensioni</span>
+   <span>Blonde</span><span>Browns</span><span>Reds</span><span>Highlights</span><span>Crazy colors</span><span>Cuts</span><span>Silver glow</span><span>Estensioni</span>
+  </div>
+ </div>
+
+ <section class="sez" id="colore">
+  <div class="wrap">
+   <div class="testa-sez">
+    <div>
+     <p class="occhiello" data-rv>I lavori del salone</p>
+     <h2 data-rv style="--d:.08s">Biondi, castani, rossi. E qualche colore pazzo.</h2>
+     <p class="lead" data-rv style="--d:.16s">Sono le stesse famiglie dei nostri highlights su Instagram. Scegli quello che ti piace e premi "Voglio questo": lo mettiamo nella tua consulenza.</p>
+    </div>
+   </div>
+   <div class="filtri" role="group" aria-label="Filtra per famiglia" data-rv>
+    <button class="chip" aria-pressed="true" data-f="tutti">Tutti</button>
+    <button class="chip" aria-pressed="false" data-f="biondo">Blonde</button>
+    <button class="chip" aria-pressed="false" data-f="castano">Browns</button>
+    <button class="chip" aria-pressed="false" data-f="rosso">Reds</button>
+    <button class="chip" aria-pressed="false" data-f="crazy">Crazy colors</button>
+    <button class="chip" aria-pressed="false" data-f="taglio">Cuts</button>
+   </div>
+   <div class="carosello" data-rv>
+    <button class="freccia prec" id="prec" aria-label="Lavori precedenti" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div class="binario" id="binario" tabindex="0" aria-label="Lavori del salone">
+     <article class="lavoro" data-fam="biondo" data-tono="biondo">
+      <div class="foto"><img src="img/schiariture-sarah.jpg" width="800" height="1067" alt="Capelli lunghi con schiariture naturali dorate" loading="lazy"><span class="fam">Blonde</span></div>
+      <h3>Schiariture naturali by Sarah</h3><p>Post del 28 novembre 2026</p>
+      <button class="voglio" data-tono="biondo" data-serv="schiariture" data-rif="Schiariture naturali by Sarah">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="castano" data-tono="castano">
+      <div class="foto"><img src="img/surreal-color.jpg" width="800" height="1067" alt="Capelli lunghi mossi, colore realizzato in salone" loading="lazy"><span class="fam">Browns</span></div>
+      <h3>Surreal color eseguito da Sara</h3><p>Post del 25 novembre 2026</p>
+      <button class="voglio" data-tono="castano" data-serv="colore" data-rif="Surreal color eseguito da Sara">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="rosso crazy" data-tono="crazy">
+      <div class="foto"><img src="img/ricci-viola.jpg" width="800" height="928" alt="Ricci definiti color prugna" loading="lazy" style="object-position:50% 30%"><span class="fam">Reds</span></div>
+      <h3>Ricci color prugna</h3><p>Post del 28 novembre 2026</p>
+      <button class="voglio" data-tono="crazy" data-serv="colore" data-rif="i ricci color prugna del 28 novembre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="castano" data-tono="castano">
+      <div class="foto"><img src="img/luce-capelli.jpg" width="800" height="1067" alt="Castano con riflessi chiari e onde" loading="lazy"><span class="fam">Browns</span></div>
+      <h3>Un po' di luce sui capelli</h3><p>Post del 17 ottobre 2026</p>
+      <button class="voglio" data-tono="castano" data-serv="schiariture" data-rif="Un po' di luce sui capelli">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="rosso crazy" data-tono="crazy">
+      <div class="foto"><img src="img/rosso-lampone.jpg" width="478" height="640" alt="Taglio liscio rosso lampone" loading="lazy"><span class="fam">Reds</span></div>
+      <h3>Rosso acceso, liscio</h3><p>Post del 17 ottobre 2026</p>
+      <button class="voglio" data-tono="crazy" data-serv="colore" data-rif="il rosso acceso del 17 ottobre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="biondo" data-tono="biondo">
+      <div class="foto"><img src="img/biondo-lungo.jpg" width="800" height="1067" alt="Biondo naturale lungo e scalato" loading="lazy"><span class="fam">Blonde</span></div>
+      <h3>Biondo lungo e scalato</h3><p>Post del 19 settembre 2026</p>
+      <button class="voglio" data-tono="biondo" data-serv="taglio" data-rif="il biondo lungo del 19 settembre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="taglio castano" data-tono="castano">
+      <div class="foto"><img src="img/taglio-corto.jpg" width="800" height="1067" alt="Taglio corto castano con riflessi" loading="lazy"><span class="fam">Cuts</span></div>
+      <h3>Corto, con riflessi</h3><p>Post del 19 settembre 2026</p>
+      <button class="voglio" data-tono="castano" data-serv="taglio" data-rif="il corto con riflessi del 19 settembre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="rosso" data-tono="rosso">
+      <div class="foto"><img src="img/rame-mosso.jpg" width="800" height="1056" alt="Ramato mosso e voluminoso" loading="lazy"><span class="fam">Reds</span></div>
+      <h3>Rame mosso</h3><p>Post del 15 settembre 2026</p>
+      <button class="voglio" data-tono="rosso" data-serv="colore" data-rif="il rame mosso del 15 settembre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="biondo" data-tono="biondo">
+      <div class="foto"><img src="img/biondo-onde.jpg" width="800" height="1052" alt="Biondo con onde morbide" loading="lazy"><span class="fam">Blonde</span></div>
+      <h3>Biondo e onde morbide</h3><p>Post del 9 settembre 2026</p>
+      <button class="voglio" data-tono="biondo" data-serv="schiariture" data-rif="il biondo con le onde del 9 settembre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="taglio castano" data-tono="castano">
+      <div class="foto"><img src="img/cambio-look.jpg" width="800" height="1066" alt="Bob castano scuro, taglio netto" loading="lazy"><span class="fam">Cuts</span></div>
+      <h3>Cambio look</h3><p>Post dell'8 settembre 2026</p>
+      <button class="voglio" data-tono="castano" data-serv="taglio" data-rif="il Cambio look dell'8 settembre">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+     <article class="lavoro" data-fam="rosso" data-tono="rosso">
+      <div class="foto"><img src="img/capolavoro-martina.jpg" width="800" height="1067" alt="Capelli lunghi ramati e mossi" loading="lazy"><span class="fam">Reds</span></div>
+      <h3>Capolavoro by Martina</h3><p>Post dell'8 agosto 2026</p>
+      <button class="voglio" data-tono="rosso" data-serv="colore" data-rif="Capolavoro by Martina">Voglio questo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+     </article>
+    </div>
+    <button class="freccia succ" id="succ" aria-label="Lavori successivi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+   </div>
+   <p class="fonte">Foto e titoli dai post di @modacapellibyrenata.</p>
+  </div>
+ </section>
+
+ <section class="sez consulenza" id="consulenza">
+  <div class="wrap">
+   <p class="occhiello" data-rv>La tua consulenza in un minuto</p>
+   <h2 data-rv style="--d:.08s">Raccontaci i tuoi capelli prima di venire.</h2>
+   <p class="lead" data-rv style="--d:.16s">Scegli cosa vorresti fare, com'è il capello oggi e quando preferisci passare. Prepariamo la scheda: puoi chiamarci e leggerla, oppure mandarla su WhatsApp.</p>
+   <div class="cons-grid">
+    <form id="form" novalidate onsubmit="return false">
+     <fieldset class="passo">
+      <legend><span class="n">1</span> Cosa vorresti fare?</legend>
+      <p class="aiuto">Puoi sceglierne più di uno.</p>
+      <div class="opzioni" id="servizi">
+       <label class="opz"><input type="checkbox" name="serv" value="colore"><span>Colore</span></label>
+       <label class="opz"><input type="checkbox" name="serv" value="schiariture"><span>Schiariture e highlights</span></label>
+       <label class="opz"><input type="checkbox" name="serv" value="taglio"><span>Taglio moda</span></label>
+       <label class="opz"><input type="checkbox" name="serv" value="estensioni"><span>Estensioni</span></label>
+       <label class="opz"><input type="checkbox" name="serv" value="cute"><span>Trattamento per la cute</span></label>
+       <label class="opz"><input type="checkbox" name="serv" value="silver"><span>Capelli grigi naturali</span></label>
+      </div>
+     </fieldset>
+
+     <fieldset class="passo" id="passoTono" hidden>
+      <legend><span class="n">2</span> Verso quale colore?</legend>
+      <p class="aiuto">Anche solo un'idea. Il tono giusto lo decidiamo insieme in salone.</p>
+      <div class="toni">
+       <div class="tono"><input type="radio" name="tono" id="t-biondo" value="biondo"><label for="t-biondo"><img src="img/schiariture-sarah.jpg" width="800" height="1067" alt="" loading="lazy">Biondo</label></div>
+       <div class="tono"><input type="radio" name="tono" id="t-castano" value="castano"><label for="t-castano"><img src="img/luce-capelli.jpg" width="800" height="1067" alt="" loading="lazy">Castano</label></div>
+       <div class="tono"><input type="radio" name="tono" id="t-rosso" value="rosso"><label for="t-rosso"><img src="img/capolavoro-martina.jpg" width="800" height="1067" alt="" loading="lazy">Rosso e rame</label></div>
+       <div class="tono"><input type="radio" name="tono" id="t-crazy" value="crazy"><label for="t-crazy"><img src="img/rosso-lampone.jpg" width="478" height="640" alt="" loading="lazy">Colore acceso</label></div>
+       <div class="tono"><input type="radio" name="tono" id="t-consiglio" value="consiglio"><label for="t-consiglio"><span class="swatch" aria-hidden="true"></span>Consigliatemi voi</label></div>
+      </div>
+     </fieldset>
+
+     <fieldset class="passo">
+      <legend><span class="n" data-num="oggi">2</span> Com'è il capello oggi?</legend>
+      <p class="aiuto">Lunghezza</p>
+      <div class="opzioni">
+       <label class="opz"><input type="radio" name="lung" value="corti"><span>Corti</span></label>
+       <label class="opz"><input type="radio" name="lung" value="medi"><span>Medi</span></label>
+       <label class="opz"><input type="radio" name="lung" value="lunghi"><span>Lunghi</span></label>
+      </div>
+      <p class="aiuto" style="margin-top:16px">Sono colorati?</p>
+      <div class="opzioni">
+       <label class="opz"><input type="radio" name="trattati" value="naturali, mai colorati"><span>No, naturali</span></label>
+       <label class="opz"><input type="radio" name="trattati" value="colorati negli ultimi 3 mesi"><span>Sì, negli ultimi 3 mesi</span></label>
+       <label class="opz"><input type="radio" name="trattati" value="colorati da più di 3 mesi"><span>Sì, da più tempo</span></label>
+      </div>
+      <div id="boxCute" hidden>
+       <p class="aiuto" style="margin-top:16px">Per la cute, cosa senti di più?</p>
+       <div class="opzioni">
+        <label class="opz"><input type="checkbox" name="cute" value="capelli che cadono"><span>Capelli che cadono</span></label>
+        <label class="opz"><input type="checkbox" name="cute" value="cute sensibile o arrossata"><span>Cute sensibile</span></label>
+        <label class="opz"><input type="checkbox" name="cute" value="cute grassa"><span>Cute grassa</span></label>
+       </div>
+      </div>
+      <div id="boxEst" hidden>
+       <p class="aiuto" style="margin-top:16px">Con le estensioni vorresti</p>
+       <div class="opzioni">
+        <label class="opz"><input type="checkbox" name="est" value="più lunghezza"><span>Più lunghezza</span></label>
+        <label class="opz"><input type="checkbox" name="est" value="più volume"><span>Più volume</span></label>
+       </div>
+      </div>
+     </fieldset>
+
+     <fieldset class="passo">
+      <legend><span class="n" data-num="quando">3</span> Quando preferisci passare?</legend>
+      <p class="aiuto">Siamo aperti dal martedì al sabato, con orario continuato. Ti confermiamo noi l'orario.</p>
+      <div class="giorni" id="giorni"></div>
+      <div class="opzioni" style="margin-top:14px">
+       <label class="opz"><input type="radio" name="fascia" value="mattina"><span>Mattina</span></label>
+       <label class="opz"><input type="radio" name="fascia" value="pausa pranzo"><span>Pausa pranzo</span></label>
+       <label class="opz"><input type="radio" name="fascia" value="pomeriggio"><span>Pomeriggio</span></label>
+      </div>
+      <label class="campo"><span>Il tuo nome</span><input id="nome" type="text" autocomplete="given-name" maxlength="40" placeholder="Es. Giulia"></label>
+      <label class="campo"><span>Altro da dirci (facoltativo)</span><textarea id="note" maxlength="300" placeholder="Es. vorrei coprire i bianchi, ho una cerimonia a gennaio"></textarea></label>
+     </fieldset>
+    </form>
+
+    <aside class="scheda" aria-labelledby="schedaTit">
+     <svg class="logo-svg" viewBox="0 0 381 140" role="img" aria-label="ModaCapelli by Renata"><use href="#logo"/></svg>
+     <h3 id="schedaTit">Scheda consulenza</h3>
+     <div class="scheda-foto"><img id="schedaImg" src="img/capolavoro-martina.jpg" width="800" height="1067" alt=""></div>
+     <ul class="righe" id="righe" aria-live="polite"></ul>
+     <div class="azioni">
+      <a class="btn btn-scuro" href="tel:+39031273151" data-ev="tel_scheda"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> Chiama e leggila: 031 273151</a>
+      <a class="btn btn-linea js-wa" href="#" data-ev="wa_scheda"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.7 1.1 1.5 1.8 2.6 2.4.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.3.1.8-.1 1.4z"/></svg> Mandala su WhatsApp</a>
+      <button class="copia" type="button" id="copia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg> Copia il testo</button>
+     </div>
+     <p class="nota-prev">Anteprima: il pulsante aprirà il WhatsApp del salone quando il sito sarà online e il numero sarà confermato.</p>
+     <details class="msg-anteprima"><summary>Vedi il messaggio</summary><pre id="msg"></pre></details>
+    </aside>
+   </div>
+  </div>
+ </section>
+
+ <section class="sez benessere" id="benessere">
+  <div class="wrap">
+   <div class="ringhiera chiara" aria-hidden="true" style="margin-bottom:46px"></div>
+   <p class="occhiello" data-rv>Benessere per cute e capelli</p>
+   <h2 data-rv style="--d:.08s">Non solo colore. Anche la cute ha bisogno di cura.</h2>
+   <p class="lead" data-rv style="--d:.16s">Nel salone usiamo trattamenti dedicati. Aggiungili alla consulenza e ne parliamo insieme.</p>
+   <div class="ben-grid">
+    <article class="ben" data-rv>
+     <div class="ben-img"><img src="img/rituale-anticaduta.jpg" width="800" height="779" alt="Balance Shampoo e Balance Energy Serum di System Professional, con la vista su Piazza Volta" loading="lazy"></div>
+     <div class="ben-corpo">
+      <h3>Rituale anticaduta</h3>
+      <p>Per lenire e riequilibrare la cute, con Balance Shampoo e Balance Energy Serum di System Professional.</p>
+      <p class="fonte">Dal post del 21 ottobre 2026.</p>
+      <button class="btn js-agg" type="button" data-serv="cute">Aggiungi alla consulenza</button>
+     </div>
+    </article>
+    <article class="ben" data-rv style="--d:.08s">
+     <div class="ben-silver"><div><b>Silver Glow</b><small>by True Grey</small></div></div>
+     <div class="ben-corpo">
+      <h3>Capelli naturalmente grigi</h3>
+      <p>Il trattamento per rivitalizzare e celebrare i capelli naturalmente grigi. Lo trovi nel nostro highlight "Silver glow".</p>
+      <button class="btn js-agg" type="button" data-serv="silver">Aggiungi alla consulenza</button>
+     </div>
+    </article>
+    <article class="ben" data-rv style="--d:.16s">
+     <div class="ben-est"><img src="img/biondo-lungo.jpg" width="800" height="1067" alt="Capelli lunghi biondi e scalati" loading="lazy"></div>
+     <div class="ben-corpo">
+      <h3>Estensioni</h3>
+      <p>Per avere più lunghezza o più volume. Ogni caso è diverso: guardiamo insieme il tuo capello e ti diciamo cosa si può fare.</p>
+      <button class="btn js-agg" type="button" data-serv="estensioni">Aggiungi alla consulenza</button>
+     </div>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="prova">
+  <div class="wrap prova-grid">
+   <div class="voto-grande" data-rv><b>4,8</b><svg viewBox="0 0 120 24" aria-hidden="true"><path transform="translate(0 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(24 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(48 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(72 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/><path transform="translate(96 0)" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.1l-5.9 3.4 1.4-6.6-5-4.5 6.6-.7z"/></svg><small>su Google</small></div>
+   <div data-rv style="--d:.1s">
+    <p class="occhiello">Le recensioni</p>
+    <h2>4,8 su 5 dalle clienti su Google.</h2>
+    <p class="lead">Lo dicono le clienti, e lo vedi nei lavori: sui social li firmiamo uno per uno, con il nome di chi li ha fatti.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="sez salone" id="salone">
+  <div class="wrap">
+   <div class="ringhiera" aria-hidden="true" style="margin-bottom:46px"></div>
+   <p class="occhiello" data-rv>Il salone</p>
+   <h2 data-rv style="--d:.08s">In Piazza Volta, a pochi passi dal lago.</h2>
+   <div class="sal-grid">
+    <div class="targa" data-rv>
+     <svg class="logo-svg" viewBox="0 0 381 140" role="img" aria-label="ModaCapelli by Renata"><use href="#logo"/></svg>
+     <h3>Orario continuato</h3>
+     <ul class="orari" id="orari"></ul>
+     <p class="stato" id="stato"><i></i><span>Martedì - sabato</span></p>
+    </div>
+    <div class="dove" data-rv style="--d:.1s">
+     <h3>Come arrivare</h3>
+     <p class="ind">Piazza Alessandro Volta 17, 22100 Como</p>
+     <p>Nel centro storico, tra il lago e il Duomo. Riconosci il salone dalle due targhe ovali ai lati della porta.</p>
+     <div class="mappa"><iframe src="https://www.google.com/maps?q=Modacapelli+by+Renata,+Piazza+Alessandro+Volta+17,+22100+Como&z=17&output=embed" title="Mappa: ModaCapelli by Renata, Piazza Volta 17, Como" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+     <div class="azioni">
+      <a class="btn btn-scuro" href="https://www.google.com/maps/search/?api=1&query=Modacapelli+by+Renata+Piazza+Alessandro+Volta+17+Como" target="_blank" rel="noopener" data-ev="maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Apri in Maps</a>
+      <a class="btn btn-linea" href="tel:+39031273151" data-ev="tel_dove"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> 031 273151</a>
+      <a class="btn btn-linea" href="https://www.instagram.com/modacapellibyrenata/" target="_blank" rel="noopener" data-ev="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg> Instagram</a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="piede">
+ <div class="wrap">
+  <div class="piede-grid">
+   <div>
+    <a class="logo" href="#top" aria-label="ModaCapelli by Renata, torna su"><svg class="logo-svg" viewBox="0 0 381 140" role="img" aria-label="ModaCapelli by Renata"><use href="#logo"/></svg></a>
+    <p>Stilisti specializzati in tagli moda, estensioni e trattamenti benessere per cute e capelli.</p>
+   </div>
+   <div>
+    <h4>Contatti</h4>
+    <ul>
+     <li>Piazza Alessandro Volta 17<br>22100 Como CO</li>
+     <li><a href="tel:+39031273151">031 273151</a></li>
+     <li><a href="https://www.instagram.com/modacapellibyrenata/" target="_blank" rel="noopener">@modacapellibyrenata</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>Orari</h4>
+    <ul>
+     <li>Mar - Gio 8:30 - 18:00</li>
+     <li>Ven - Sab 8:30 - 18:30</li>
+     <li>Domenica e lunedì chiuso</li>
+    </ul>
+   </div>
+  </div>
+  <div class="credito">
+   <span>Modacapelli di Fedeli Renata &amp; Marino Salvatore S.n.c.</span>
+   <span>Sito realizzato da <a href="https://instagram.com/sentiero.ai" target="_blank" rel="noopener">Sentiero AI</a></span>
+  </div>
+ </div>
+</footer>
+
+<div class="barra-cel">
+ <a class="btn btn-scuro" href="tel:+39031273151" data-ev="tel_barra"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> Chiama</a>
+ <a class="btn btn-rosso" href="#consulenza" data-ev="barra_cons">Consulenza</a>
+</div>
+
+<script>
+(function(){"use strict";
+var WHATSAPP_NUMBER = "";   // prévia: vazio. O salão só divulga o fixo 031 273151; confirmar se há celular com WhatsApp (ex.: "393xxxxxxxxx")
+var TEL = "031 273151";
+window.dataLayer = window.dataLayer || [];
+function track(ev, p){ var o = {event: ev}; if (p) for (var k in p) o[k] = p[k]; window.dataLayer.push(o); }
+function wa(t){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(t); }
+function $(s, r){ return (r||document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+var calmo = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* tracking dei link */
+$$("[data-ev]").forEach(function(a){ a.addEventListener("click", function(){ track(a.getAttribute("data-ev")); }); });
+
+/* testata e menu */
+var testata = $("#testata"), menu = $("#menu"), panino = $("#panino");
+function sc(){ testata.classList.toggle("pieno", scrollY > 20); }
+addEventListener("scroll", sc, {passive:true}); sc();
+function chiudi(){ menu.classList.remove("aperto"); panino.setAttribute("aria-expanded","false"); panino.setAttribute("aria-label","Apri il menu"); document.body.classList.remove("menu-aperto"); }
+panino.addEventListener("click", function(){
+ var ap = !menu.classList.contains("aperto");
+ menu.classList.toggle("aperto", ap); panino.setAttribute("aria-expanded", ap); panino.setAttribute("aria-label", ap ? "Chiudi il menu" : "Apri il menu");
+ document.body.classList.toggle("menu-aperto", ap); if (ap) testata.classList.add("pieno");
+});
+$$("#menu a").forEach(function(a){ a.addEventListener("click", chiudi); });
+addEventListener("keydown", function(e){ if (e.key === "Escape") chiudi(); });
+
+/* reveal */
+if ("IntersectionObserver" in window && !calmo){
+ var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {rootMargin:"0px 0px -8% 0px"});
+ $$("[data-rv]").forEach(function(el){ io.observe(el); });
+} else { $$("[data-rv]").forEach(function(el){ el.classList.add("in"); }); }
+
+/* ovale che cambia foto */
+var foto = $$("#ovale img"), fi = 0, firma = $("#firma");
+if (!calmo && foto.length > 1){
+ setInterval(function(){
+  if (document.hidden) return;
+  foto[fi].classList.remove("on"); fi = (fi + 1) % foto.length; foto[fi].classList.add("on");
+  firma.textContent = foto[fi].getAttribute("data-firma");
+ }, 4200);
+}
+
+/* orari (Europe/Rome). Fonte: targa sulla porta del salone; da confermare. d: 0 = domenica */
+var ORARI = {2:[510,1080],3:[510,1080],4:[510,1080],5:[510,1110],6:[510,1110]};
+var NOMI = ["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"];
+var NOMI_C = ["dom","lun","mar","mer","gio","ven","sab"];
+var MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+function hm(m){ return Math.floor(m/60) + ":" + ("0" + m%60).slice(-2); }
+function oraRoma(){
+ var q = new URLSearchParams(location.search), t = q.get("t"), d = q.get("d");
+ var parts = new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+ var o = {}; parts.forEach(function(p){ o[p.type] = p.value; });
+ var wd = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];
+ var min = (+o.hour) * 60 + (+o.minute);
+ if (t && /^\d{1,2}:\d{2}$/.test(t)){ var a = t.split(":"); min = (+a[0]) * 60 + (+a[1]); }
+ if (d !== null && /^[0-6]$/.test(d)) wd = +d;
+ return {d: wd, m: min, y: +o.year, mo: +o.month, g: +o.day};
+}
+function prossimaApertura(d){ for (var i = 1; i <= 7; i++){ var x = (d + i) % 7; if (ORARI[x]) return {i:i, d:x}; } }
+function stato(){
+ var r = oraRoma(), o = ORARI[r.d], s;
+ if (o && r.m >= o[0] && r.m < o[1]){
+  s = {aperto:true, titolo:"Aperto ora", sotto:"orario continuato fino alle " + hm(o[1])};
+ } else if (o && r.m < o[0]){
+  s = {aperto:false, titolo:"Apriamo alle " + hm(o[0]), sotto:"oggi, orario continuato"};
+ } else {
+  var p = prossimaApertura(r.d);
+  s = {aperto:false, titolo:"Ora chiuso", sotto:"riapriamo " + (p.i === 1 ? "domani" : NOMI[p.d]) + " alle " + hm(ORARI[p.d][0])};
+ }
+ s.d = r.d; return s;
+}
+function disegnaStato(){
+ var s = stato();
+ var tm = $("#targaMini"); tm.classList.toggle("aperto", s.aperto); $("#tmStato").textContent = s.titolo; $("#tmOra").textContent = s.sotto;
+ var st = $("#stato"); st.classList.toggle("aperto", s.aperto); st.querySelector("span").textContent = s.titolo + ", " + s.sotto;
+ var ul = $("#orari"); ul.innerHTML = "";
+ [2,3,4,5,6,0,1].forEach(function(d){
+  var li = document.createElement("li"), o = ORARI[d];
+  if (!o) li.classList.add("chiuso"); if (d === s.d) li.classList.add("oggi");
+  li.innerHTML = "<span>" + NOMI[d].charAt(0).toUpperCase() + NOMI[d].slice(1) + "</span><span>" + (o ? hm(o[0]) + " - " + hm(o[1]) : "chiuso") + "</span>";
+  ul.appendChild(li);
+ });
+}
+disegnaStato(); setInterval(disegnaStato, 60000);
+
+/* giorni per la consulenza: prossimi 10 giorni di apertura */
+(function(){
+ var r = oraRoma(), base = Date.UTC(r.y, r.mo - 1, r.g), box = $("#giorni"), n = 0;
+ for (var i = 0; n < 10 && i < 30; i++){
+  var dt = new Date(base + i * 864e5), d = (r.d + i) % 7, o = ORARI[d];
+  if (!o) continue;
+  if (i === 0 && r.m > o[1] - 90) continue;  // oggi solo se c'è ancora tempo
+  var etich = i === 0 ? "Oggi" : i === 1 ? "Domani" : NOMI_C[d].charAt(0).toUpperCase() + NOMI_C[d].slice(1);
+  var testo = (i === 0 ? "oggi, " : i === 1 ? "domani, " : "") + NOMI[d] + " " + dt.getUTCDate() + " " + MESI[dt.getUTCMonth()];
+  var w = document.createElement("div"); w.className = "giorno";
+  w.innerHTML = '<input type="radio" name="giorno" id="g' + n + '" value="' + testo + '"><label for="g' + n + '"><b>' + etich + '</b><small>' + dt.getUTCDate() + " " + MESI[dt.getUTCMonth()].slice(0,3) + '</small></label>';
+  box.appendChild(w); n++;
+ }
+})();
+
+/* carosello con filtri */
+var bin = $("#binario"), prec = $("#prec"), succ = $("#succ");
+function frecce(){ var max = bin.scrollWidth - bin.clientWidth - 4; prec.disabled = bin.scrollLeft <= 4; succ.disabled = bin.scrollLeft >= max; }
+function passo(){ var c = $(".lavoro:not([hidden])", bin); return c ? c.getBoundingClientRect().width + 18 : 300; }
+prec.addEventListener("click", function(){ bin.scrollBy({left:-passo() * (innerWidth > 1000 ? 2 : 1), behavior: calmo ? "auto" : "smooth"}); });
+succ.addEventListener("click", function(){ bin.scrollBy({left: passo() * (innerWidth > 1000 ? 2 : 1), behavior: calmo ? "auto" : "smooth"}); });
+bin.addEventListener("scroll", frecce, {passive:true}); addEventListener("resize", frecce); frecce();
+$$(".chip").forEach(function(b){
+ b.addEventListener("click", function(){
+  var f = b.getAttribute("data-f");
+  $$(".chip").forEach(function(x){ x.setAttribute("aria-pressed", x === b); });
+  $$(".lavoro", bin).forEach(function(c){ c.hidden = !(f === "tutti" || c.getAttribute("data-fam").split(" ").indexOf(f) >= 0); });
+  bin.scrollLeft = 0; frecce(); track("filtro", {famiglia: f});
+ });
+});
+
+/* consulenza */
+var form = $("#form"), passoTono = $("#passoTono"), rif = "";
+var FOTO_TONO = {biondo:"img/schiariture-sarah.jpg", castano:"img/luce-capelli.jpg", rosso:"img/capolavoro-martina.jpg", crazy:"img/rosso-lampone.jpg", consiglio:"img/surreal-color.jpg"};
+var NOME_TONO = {biondo:"biondo", castano:"castano", rosso:"rosso e rame", crazy:"un colore acceso", consiglio:"da decidere insieme"};
+var NOME_SERV = {colore:"colore", schiariture:"schiariture e highlights", taglio:"taglio moda", estensioni:"estensioni", cute:"trattamento per la cute", silver:"trattamento per capelli grigi naturali (Silver Glow)"};
+function val(n){ var e = $('input[name="' + n + '"]:checked', form); return e ? e.value : ""; }
+function vals(n){ return $$('input[name="' + n + '"]:checked', form).map(function(e){ return e.value; }); }
+function elenco(a){ return a.length < 2 ? a.join("") : a.slice(0,-1).join(", ") + " e " + a[a.length-1]; }
+var imgTok = 0;
+function aggiorna(){
+ var serv = vals("serv"), tono = val("tono");
+ var colore = serv.indexOf("colore") >= 0 || serv.indexOf("schiariture") >= 0;
+ passoTono.hidden = !colore;
+ $('[data-num="oggi"]').textContent = colore ? "3" : "2";
+ $('[data-num="quando"]').textContent = colore ? "4" : "3";
+ $("#boxCute").hidden = serv.indexOf("cute") < 0;
+ $("#boxEst").hidden = serv.indexOf("estensioni") < 0;
+ $$(".js-agg").forEach(function(b){ var on = serv.indexOf(b.getAttribute("data-serv")) >= 0; b.classList.toggle("fatto", on); b.textContent = on ? "Nella tua consulenza" : "Aggiungi alla consulenza"; });
+ var lung = val("lung"), tratt = val("trattati"), cute = vals("cute"), est = vals("est"), giorno = val("giorno"), fascia = val("fascia");
+ var nome = $("#nome").value.trim(), note = $("#note").value.trim();
+ var righe = [
+  ["Servizi", serv.length ? elenco(serv.map(function(s){ return NOME_SERV[s]; })) : ""],
+  colore ? ["Colore", tono ? NOME_TONO[tono] + (rif ? " (come " + rif + ")" : "") : (rif ? "come " + rif : "")] : null,
+  ["Capelli", [lung, tratt].filter(Boolean).join(", ")],
+  serv.indexOf("cute") >= 0 ? ["Cute", elenco(cute)] : null,
+  serv.indexOf("estensioni") >= 0 ? ["Estensioni", elenco(est)] : null,
+  ["Quando", [giorno, fascia].filter(Boolean).join(", ")],
+  ["Nome", nome]
+ ].filter(Boolean);
+ var ul = $("#righe"); ul.innerHTML = "";
+ righe.forEach(function(r){ var li = document.createElement("li"); if (!r[1]) li.className = "vuoto"; li.innerHTML = "<b></b><span></span>"; li.children[0].textContent = r[0]; li.children[1].textContent = r[1] || "da scegliere"; ul.appendChild(li); });
+ var src = FOTO_TONO[tono] || (rif && $(".lavoro .voglio[data-rif=\"" + rif.replace(/"/g,"") + "\"]") ? $(".voglio[data-rif=\"" + rif.replace(/"/g,"") + "\"]").closest(".lavoro").querySelector("img").getAttribute("src") : null);
+ var im = $("#schedaImg");
+ if (src && im.getAttribute("src") !== src){ var tok = ++imgTok; var pre = new Image(); pre.onload = function(){ if (tok === imgTok) im.src = src; }; pre.src = src; }
+ // messaggio
+ var m = "Buongiorno! " + (nome ? "Sono " + nome + ", vorrei" : "Vorrei") + " fissare una consulenza.";
+ righe.forEach(function(r){ if (r[1] && r[0] !== "Nome") m += "\n" + r[0] + ": " + r[1]; });
+ if (note) m += "\nNote: " + note;
+ m += "\nMi dite voi l'orario? Grazie!";
+ $("#msg").textContent = m;
+ return m;
+}
+form.addEventListener("change", aggiorna); form.addEventListener("input", aggiorna);
+
+function aggiungiServ(s){ var c = $('input[name="serv"][value="' + s + '"]', form); if (c && !c.checked){ c.checked = true; } }
+$$(".voglio").forEach(function(b){
+ b.addEventListener("click", function(){
+  aggiungiServ(b.getAttribute("data-serv"));
+  if (b.getAttribute("data-serv") === "taglio" || b.getAttribute("data-serv") === "colore" || b.getAttribute("data-serv") === "schiariture"){
+   var t = $("#t-" + b.getAttribute("data-tono")); if (t && b.getAttribute("data-serv") !== "taglio") t.checked = true;
+  }
+  rif = b.getAttribute("data-rif"); aggiorna();
+  track("voglio_questo", {rif: rif});
+  $("#consulenza").scrollIntoView({behavior: calmo ? "auto" : "smooth"});
+ });
+});
+$$(".js-agg").forEach(function(b){
+ b.addEventListener("click", function(){
+  var c = $('input[name="serv"][value="' + b.getAttribute("data-serv") + '"]', form);
+  c.checked = !c.checked; aggiorna(); track("aggiungi_servizio", {servizio: c.value});
+ });
+});
+$$('input[name="tono"]', form).forEach(function(r){ r.addEventListener("change", function(){ rif = ""; aggiorna(); }); });
+
+/* anteprima: niente numero, mostriamo il messaggio */
+var toast = document.createElement("div"); toast.className = "toast"; toast.setAttribute("role","status"); document.body.appendChild(toast);
+var tt;
+function avviso(titolo, testo, q){
+ toast.innerHTML = "<b></b><span></span>" + (q ? "<q></q>" : "");
+ toast.children[0].textContent = titolo; toast.children[1].textContent = testo; if (q) toast.querySelector("q").textContent = q;
+ toast.classList.add("on"); clearTimeout(tt); tt = setTimeout(function(){ toast.classList.remove("on"); }, q ? 7000 : 3200);
+}
+$$(".js-wa").forEach(function(a){
+ a.addEventListener("click", function(e){
+  var t = aggiorna();
+  if (!WHATSAPP_NUMBER){ e.preventDefault(); avviso("Anteprima", "Quando il sito sarà online, questo pulsante apre WhatsApp con il messaggio:", t); return; }
+  a.href = wa(t); a.target = "_blank"; a.rel = "noopener";
+ });
+});
+$("#copia").addEventListener("click", function(){
+ var t = aggiorna();
+ function ok(){ avviso("Copiato", "Il testo della scheda è pronto da incollare."); track("copia_scheda"); }
+ if (navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(ok, function(){ fallback(t); ok(); }); } else { fallback(t); ok(); }
+});
+function fallback(t){ var ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch(_){} ta.remove(); }
+aggiorna();
+})();
+</script>
+</body>
+</html>
